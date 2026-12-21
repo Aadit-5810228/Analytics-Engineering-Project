@@ -1,0 +1,9 @@
+branch_id,branch_name,area,opened_year,_source_file,_loaded_at
+b01,abbeygate,north,1962,branches.csv,2026-12-21 12:01:15
+b02,brookfield,north,1974,branches.csv,2026-12-21 12:01:15
+b03,castlemere,east,1988,branches.csv,2026-12-21 12:01:15
+b04,dunmore,east,1995,branches.csv,2026-12-21 12:01:15
+b05,elmstead,south,1971,branches.csv,2026-12-21 12:01:15
+b06,fairholme,south,2003,branches.csv,2026-12-21 12:01:15
+b07,greystone,west,1958,branches.csv,2026-12-21 12:01:15
+b08,harlow green,west,2011,branches.csv,2026-12-21 12:01:15
