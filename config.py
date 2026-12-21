@@ -10,7 +10,7 @@ import os
 
 # ---- Folders and files ----
 PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))   # the repository folder (where this file is)
-DATA_DIR = "/content/library_data"                          # where the raw CSVs are uploaded in Colab
+DATA_DIR = os.path.join(PROJECT_DIR, "data", "raw")        # raw CSVs, kept in the repository
 FILES = {"branches": "branches.csv", "members": "members.csv", "items": "items.csv", "loans": "loans.csv"}
 LAKE_DIR = os.path.join(PROJECT_DIR, "datalake")            # datalake/bronze, datalake/silver, datalake/gold
 
