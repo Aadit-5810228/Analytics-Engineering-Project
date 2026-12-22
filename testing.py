@@ -1,11 +1,3 @@
-"""
-testing.py - the tests for the library data pipeline (bronze -> silver).
-
-Each test is one function. The notebook calls each test at the point in the
-pipeline where it belongs, and passes in the tables and settings it needs.
-Every test prints its results and PASS/FAIL, and returns its results table.
-"""
-
 import numpy as np
 import pandas as pd
 from IPython.display import display
