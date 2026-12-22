@@ -1,11 +1,3 @@
-"""
-config.py - every setting for the library data pipeline, kept apart from the code that uses them.
-
-The notebook loads this file with "from config import *", so each name below can be used as it is.
-Only the four repository settings in the notebook's first cell are not here: the notebook needs
-them to fetch this file from GitHub.
-"""
-
 import os
 
 # ---- Folders and files ----
