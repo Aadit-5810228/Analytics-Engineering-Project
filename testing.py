@@ -335,3 +335,13 @@ def gold_loans_check(silver_tables, gold_loans):
     display(gold_check)
     print(f"\nOVERALL: {'PASS' if (gold_check['result'] == 'PASS').all() else 'FAIL'}")
     return gold_check
+
+def area_check(gold_loans):
+    """
+    Check: every loan in gold_loans has an area.
+    INPUT: gold_loans (DataFrame)
+    OUTPUT: True if no area is missing, False if not
+    """
+    print(f"{line}\n AREA CHECK: NO MISSING VALUES\n{line}")
+    missing = gold_loans["area"].isna() | (gold_loans["area"].astype(str).str.strip() == "")
+    return show_result("gold_loans.area has no missing values", gold_loans[missing])
