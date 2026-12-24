@@ -345,3 +345,16 @@ def area_check(gold_loans):
     print(f"{line}\n AREA CHECK: NO MISSING VALUES\n{line}")
     missing = gold_loans["area"].isna() | (gold_loans["area"].astype(str).str.strip() == "")
     return show_result("gold_loans.area has no missing values", gold_loans[missing])
+
+def unknown_items_check(silver_tables, gold_loans):
+    """
+    Check: item_type and category are "unknown" for loans whose item is not in the items table, and only for those.
+    INPUT: silver_tables (dict of DataFrames; uses items); gold_loans (DataFrame)
+    OUTPUT: True if the check passed, False if not
+    """
+    not_found = ~gold_loans["item_id"].isin(silver_tables["items"]["item_id"])
+    unknown = gold_loans[["item_type", "category"]] == "unknown"
+    bad_rows = gold_loans[(not_found & ~unknown.all(axis=1)) | (~not_found & unknown.any(axis=1))]
+
+    print(f"{line}\n UNKNOWN ITEMS CHECK   |   {not_found.sum():,} loans with an item not in the items table\n{line}")
+    return show_result("item_type and category are 'unknown' only for items not found", bad_rows)
