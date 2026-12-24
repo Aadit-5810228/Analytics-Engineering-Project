@@ -1,801 +1,801 @@
 member_id,join_date,age_band,membership_type,home_branch_id,postcode,_source_file,_loaded_at
-m00001,08/10/2017,under 12,junior,b07,zz5 1qa,members.csv,2026-12-24 23:04:31
-m00002,28/08/2022,18-34,standard,b05,zz6 8hd,members.csv,2026-12-24 23:04:31
-m00003,08/12/2024,60+,concession,b01,zz3 1tq,members.csv,2026-12-24 23:04:31
-m00004,02/08/2024,12-17,junior,b03,zz2 9gs,members.csv,2026-12-24 23:04:31
-m00005,18/09/2024,12-17,junior,b01,zz3 6db,members.csv,2026-12-24 23:04:31
-m00006,06/09/2020,60+,concession,b02,zz2 1pe,members.csv,2026-12-24 23:04:31
-m00007,24/07/2019,18-34,standard,b03,zz3 5gg,members.csv,2026-12-24 23:04:31
-m00008,28/06/2020,18-34,standard,b05,zz8 3ta,members.csv,2026-12-24 23:04:31
-m00009,26/11/2022,35-59,standard,b05,zz1 5gn,members.csv,2026-12-24 23:04:31
-m00010,26/04/2017,12-17,junior,b05,zz84gf,members.csv,2026-12-24 23:04:31
-m00011,07/03/2019,35-59,standard,b01,zz1 1fq,members.csv,2026-12-24 23:04:31
-m00012,31/10/2016,60+,standard,b07,zz9 5er,members.csv,2026-12-24 23:04:31
-m00013,30/08/2025,18-34,standard,b05,zz7 7lj,members.csv,2026-12-24 23:04:31
-m00014,23/10/2022,35-59,standard,b03,zz4 4ra,members.csv,2026-12-24 23:04:31
-m00015,21/05/2024,under 12,junior,b03,zz78zr,members.csv,2026-12-24 23:04:31
-m00016,06/07/2020,35-59,standard,b01,zz7 7ea,members.csv,2026-12-24 23:04:31
-m00017,13/07/2025,60+,standard,b03,zz7 3pt,members.csv,2026-12-24 23:04:31
-m00018,13/04/2021,18-34,standard,b07,zz2 4qj,members.csv,2026-12-24 23:04:31
-m00019,16/02/2024,60+,standard,b06,zz2 1nj,members.csv,2026-12-24 23:04:31
-m00020,19/01/2023,35-59,standard,b07,zz7 7yl,members.csv,2026-12-24 23:04:31
-m00021,07/09/2017,35-59,standard,b03,zz3 8td,members.csv,2026-12-24 23:04:31
-m00022,12/01/2017,60+,standard,b06,zz7 7ne,members.csv,2026-12-24 23:04:31
-m00023,14/02/2019,12-17,junior,b03,zz3 5hg,members.csv,2026-12-24 23:04:31
-m00024,31/07/2023,35-59,standard,b02,zz9 7wh,members.csv,2026-12-24 23:04:31
-m00025,18/06/2017,60+,concession,b01,zz9 8qq,members.csv,2026-12-24 23:04:31
-m00026,21/12/2015,12-17,junior,b05,zz7 4bz,members.csv,2026-12-24 23:04:31
-m00027,27/07/2025,12-17,junior,b02,zz6 7nr,members.csv,2026-12-24 23:04:31
-m00028,22/07/2025,12-17,junior,b06,zz5 4hy,members.csv,2026-12-24 23:04:31
-m00029,05/12/2020,35-59,standard,b01,zz8 6qa,members.csv,2026-12-24 23:04:31
-m00030,24/10/2015,60+,concession,b05,zz4 6lf,members.csv,2026-12-24 23:04:31
-m00031,18/04/2025,18-34,standard,b02,,members.csv,2026-12-24 23:04:31
-m00032,18/06/2018,35-59,standard,b05,zz5 8et,members.csv,2026-12-24 23:04:31
-m00033,03/06/2020,60+,standard,b03,zz3 6gn,members.csv,2026-12-24 23:04:31
-m00034,17/12/2020,35-59,standard,b05,zz2 5np,members.csv,2026-12-24 23:04:31
-m00035,07/03/2015,35-59,standard,b07,zz3 7ts,members.csv,2026-12-24 23:04:31
-m00036,17/07/2025,under 12,junior,b01,zz5 3sn,members.csv,2026-12-24 23:04:31
-m00037,20/05/2016,35-59,standard,b03,zz1 7dt,members.csv,2026-12-24 23:04:31
-m00038,19/11/2022,18-34,standard,b01,zz2 3nb,members.csv,2026-12-24 23:04:31
-m00039,04/12/2019,35-59,standard,b01,zz4 9ax,members.csv,2026-12-24 23:04:31
-m00040,09/04/2022,12-17,junior,b06,zz6 7rq,members.csv,2026-12-24 23:04:31
-m00041,03/12/2023,18-34,standard,b06,zz5 5yp,members.csv,2026-12-24 23:04:31
-m00042,18/06/2024,under 12,junior,b06,zz8 7wr,members.csv,2026-12-24 23:04:31
-m00043,05/09/2019,12-17,junior,b06,zz1 6rz,members.csv,2026-12-24 23:04:31
-m00044,18/04/2023,18-34,standard,b03,zz6 6sz,members.csv,2026-12-24 23:04:31
-m00045,02/09/2016,35-59,standard,b01,zz2 1zd,members.csv,2026-12-24 23:04:31
-m00046,30/08/2022,35-59,standard,b05,zz8 3yr,members.csv,2026-12-24 23:04:31
-m00047,07/04/2021,under 12,junior,b02,zz9 8tb,members.csv,2026-12-24 23:04:31
-m00048,04/09/2019,60+,standard,b01,zz7 6ye,members.csv,2026-12-24 23:04:31
-m00049,18/04/2016,12-17,junior,b05,zz1 7ng,members.csv,2026-12-24 23:04:31
-m00050,11/04/2020,35-59,standard,b08,zz1 6qp,members.csv,2026-12-24 23:04:31
-m00051,13/09/2017,18-34,standard,b03,zz9 9ld,members.csv,2026-12-24 23:04:31
-m00052,14/09/2023,60+,concession,b08,zz9 6pb,members.csv,2026-12-24 23:04:31
-m00053,22/05/2017,60+,standard,b08,zz5 7bl,members.csv,2026-12-24 23:04:31
-m00054,01/07/2015,35-59,standard,b05,zz8 2rl,members.csv,2026-12-24 23:04:31
-m00055,25/10/2017,under 12,junior,b03,zz2 1es,members.csv,2026-12-24 23:04:31
-m00056,31/07/2025,35-59,standard,b06,zz8 8dz,members.csv,2026-12-24 23:04:31
-m00057,14/08/2020,35-59,standard,b07,zz1 8du,members.csv,2026-12-24 23:04:31
-m00058,08/10/2018,60+,concession,b03,zz9 9zz,members.csv,2026-12-24 23:04:31
-m00059,09/04/2015,18-34,standard,b02,zz5 3ne,members.csv,2026-12-24 23:04:31
-m00060,18/05/2025,12-17,junior,b05,zz6 7rb,members.csv,2026-12-24 23:04:31
-m00061,10/04/2022,60+,standard,b02,zz4 8bt,members.csv,2026-12-24 23:04:31
-m00062,11/01/2021,60+,standard,b08,zz3 6sr,members.csv,2026-12-24 23:04:31
-m00063,15/02/2019,under 12,junior,b05,zz4 8yd,members.csv,2026-12-24 23:04:31
-m00064,29/05/2016,18-34,standard,b02,zz4 5hz,members.csv,2026-12-24 23:04:31
-m00065,14/12/2022,35-59,standard,b02,zz6 3hq,members.csv,2026-12-24 23:04:31
-m00066,22/11/2022,35-59,standard,b01,zz6 4ww,members.csv,2026-12-24 23:04:31
-m00067,31/08/2022,12-17,junior,b05,zz7 2jg,members.csv,2026-12-24 23:04:31
-m00068,25/11/2018,18-34,standard,b04,zz1 1ew,members.csv,2026-12-24 23:04:31
-m00069,30/08/2025,18-34,standard,b03,zz4 8hx,members.csv,2026-12-24 23:04:31
-m00070,23/05/2022,18-34,standard,b08,zz9 6au,members.csv,2026-12-24 23:04:31
-m00071,07/09/2022,60+,concession,b07,zz6 6ed,members.csv,2026-12-24 23:04:31
-m00072,28/03/2024,under 12,junior,b04,zz1 1ja,members.csv,2026-12-24 23:04:31
-m00073,19/02/2021,60+,standard,b07,zz6 6xe,members.csv,2026-12-24 23:04:31
-m00074,01/03/2018,60+,standard,b01,zz8 9jn,members.csv,2026-12-24 23:04:31
-m00075,26/01/2015,35-59,standard,b05,zz88pn,members.csv,2026-12-24 23:04:31
-m00076,06/04/2024,18-34,standard,b04,zz5 4uw,members.csv,2026-12-24 23:04:31
-m00077,08/04/2021,35-59,standard,b02,zz9 9sf,members.csv,2026-12-24 23:04:31
-m00078,15/06/2017,60+,concession,b03,zz5 9qh,members.csv,2026-12-24 23:04:31
-m00079,23/04/2023,35-59,standard,b08,,members.csv,2026-12-24 23:04:31
-m00080,09/11/2015,35-59,standard,b07,,members.csv,2026-12-24 23:04:31
-m00081,28/09/2016,18-34,standard,b02,zz2 4gl,members.csv,2026-12-24 23:04:31
-m00082,26/05/2018,60+,standard,b02,zz2 9tr,members.csv,2026-12-24 23:04:31
-m00083,20/01/2024,60+,concession,b07,zz5 1yd,members.csv,2026-12-24 23:04:31
-m00084,20/01/2024,60+,standard,b01,zz5 5sz,members.csv,2026-12-24 23:04:31
-m00085,23/09/2023,18-34,standard,b05,zz28yl,members.csv,2026-12-24 23:04:31
-m00086,09/03/2015,60+,concession,b06,zz6 3pw,members.csv,2026-12-24 23:04:31
-m00087,29/12/2016,35-59,standard,b01,zz4 4xl,members.csv,2026-12-24 23:04:31
-m00088,17/06/2025,18-34,standard,b05,zz2 1uz,members.csv,2026-12-24 23:04:31
-m00089,17/06/2022,18-34,standard,b04,zz93fe,members.csv,2026-12-24 23:04:31
-m00090,31/03/2015,18-34,standard,b07,zz3 3de,members.csv,2026-12-24 23:04:31
-m00091,02/02/2017,60+,concession,b03,zz1 8qy,members.csv,2026-12-24 23:04:31
-m00092,03/03/2019,35-59,standard,b01,zz5 7uq,members.csv,2026-12-24 23:04:31
-m00093,01/08/2019,35-59,standard,b06,zz8 5fx,members.csv,2026-12-24 23:04:31
-m00094,08/10/2021,under 12,junior,b02,zz7 6rn,members.csv,2026-12-24 23:04:31
-m00095,11/03/2021,60+,concession,b02,zz3 1ht,members.csv,2026-12-24 23:04:31
-m00096,17/10/2024,35-59,standard,b01,zz8 9ur,members.csv,2026-12-24 23:04:31
-m00097,20/06/2016,35-59,standard,b07,zz8 4dq,members.csv,2026-12-24 23:04:31
-m00098,24/10/2022,under 12,junior,b03,zz7 4dr,members.csv,2026-12-24 23:04:31
-m00099,26/01/2024,35-59,standard,b06,,members.csv,2026-12-24 23:04:31
-m00100,01/04/2024,18-34,standard,b08,zz6 7af,members.csv,2026-12-24 23:04:31
-m00101,10/03/2025,18-34,standard,b05,zz32zg,members.csv,2026-12-24 23:04:31
-m00102,03/08/2022,35-59,standard,b01,zz2 8sb,members.csv,2026-12-24 23:04:31
-m00103,12/05/2016,60+,concession,b03,zz94sr,members.csv,2026-12-24 23:04:31
-m00104,07/01/2022,60+,concession,b06,zz4 5bb,members.csv,2026-12-24 23:04:31
-m00105,13/11/2024,60+,concession,b02,zz3 6wb,members.csv,2026-12-24 23:04:31
-m00106,08/06/2016,35-59,standard,b06,zz1 2sp,members.csv,2026-12-24 23:04:31
-m00107,18/09/2021,60+,standard,b02,zz2 3jx,members.csv,2026-12-24 23:04:31
-m00108,27/01/2025,18-34,standard,b02,zz2 9aq,members.csv,2026-12-24 23:04:31
-m00109,02/05/2022,35-59,standard,b08,zz21xy,members.csv,2026-12-24 23:04:31
-m00110,30/12/2017,12-17,junior,b03,zz1 3fg,members.csv,2026-12-24 23:04:31
-m00111,14/02/2015,18-34,standard,b05,zz23yu,members.csv,2026-12-24 23:04:31
-m00112,05/08/2019,35-59,standard,b08,zz2 2xq,members.csv,2026-12-24 23:04:31
-m00113,28/04/2018,18-34,standard,b05,zz4 2zx,members.csv,2026-12-24 23:04:31
-m00114,20/12/2023,18-34,standard,b08,zz2 8yj,members.csv,2026-12-24 23:04:31
-m00115,16/07/2015,60+,concession,b06,zz8 9pb,members.csv,2026-12-24 23:04:31
-m00116,25/11/2017,35-59,standard,b06,zz91ah,members.csv,2026-12-24 23:04:31
-m00117,09/12/2023,under 12,junior,b07,zz53fw,members.csv,2026-12-24 23:04:31
-m00118,11/02/2023,12-17,junior,b05,zz6 8jf,members.csv,2026-12-24 23:04:31
-m00119,17/01/2015,35-59,standard,b01,zz6 4tq,members.csv,2026-12-24 23:04:31
-m00120,17/02/2015,under 12,junior,b02,zz6 5ee,members.csv,2026-12-24 23:04:31
-m00121,22/02/2025,under 12,junior,b02,zz7 4wf,members.csv,2026-12-24 23:04:31
-m00122,25/01/2017,18-34,standard,b03,zz9 9st,members.csv,2026-12-24 23:04:31
-m00123,27/06/2025,18-34,standard,b03,zz1 8pu,members.csv,2026-12-24 23:04:31
-m00124,13/04/2019,35-59,standard,b02,zz6 2ta,members.csv,2026-12-24 23:04:31
-m00125,19/09/2022,18-34,standard,b08,zz3 2wh,members.csv,2026-12-24 23:04:31
-m00126,07/09/2017,35-59,standard,b08,zz3 9pl,members.csv,2026-12-24 23:04:31
-m00127,19/11/2021,60+,concession,b06,zz4 5jr,members.csv,2026-12-24 23:04:31
-m00128,28/01/2016,35-59,standard,b02,,members.csv,2026-12-24 23:04:31
-m00129,29/01/2023,18-34,standard,b02,zz4 2df,members.csv,2026-12-24 23:04:31
-m00130,17/06/2017,35-59,standard,b06,zz3 5px,members.csv,2026-12-24 23:04:31
-m00131,18/05/2017,12-17,junior,b05,zz9 4wy,members.csv,2026-12-24 23:04:31
-m00132,15/11/2016,under 12,junior,b03,zz3 2us,members.csv,2026-12-24 23:04:31
-m00133,26/09/2022,12-17,junior,b05,zz5 8xx,members.csv,2026-12-24 23:04:31
-m00134,03/06/2019,12-17,junior,b01,zz9 7wb,members.csv,2026-12-24 23:04:31
-m00135,23/09/2017,35-59,standard,b01,zz3 4ur,members.csv,2026-12-24 23:04:31
-m00136,04/09/2020,35-59,standard,b05,zz2 9yq,members.csv,2026-12-24 23:04:31
-m00137,31/10/2016,35-59,standard,b07,zz3 5bq,members.csv,2026-12-24 23:04:31
-m00138,11/11/2021,35-59,standard,b01,zz6 8jh,members.csv,2026-12-24 23:04:31
-m00139,13/05/2020,35-59,standard,b03,zz3 8fh,members.csv,2026-12-24 23:04:31
-m00140,03/05/2020,35-59,standard,b02,zz61pu,members.csv,2026-12-24 23:04:31
-m00141,14/07/2022,12-17,junior,b02,zz6 2aa,members.csv,2026-12-24 23:04:31
-m00142,25/04/2022,60+,standard,b03,zz1 6ql,members.csv,2026-12-24 23:04:31
-m00143,18/11/2016,35-59,standard,b03,zz3 5zh,members.csv,2026-12-24 23:04:31
-m00144,17/03/2025,under 12,junior,b07,zz4 2jj,members.csv,2026-12-24 23:04:31
-m00145,02/07/2020,under 12,junior,b01,zz6 5et,members.csv,2026-12-24 23:04:31
-m00146,28/10/2024,35-59,standard,b06,zz7 5ag,members.csv,2026-12-24 23:04:31
-m00147,08/04/2025,under 12,junior,b03,zz1 7ft,members.csv,2026-12-24 23:04:31
-m00148,19/01/2016,60+,concession,b08,zz1 7ss,members.csv,2026-12-24 23:04:31
-m00149,30/09/2021,35-59,standard,b02,,members.csv,2026-12-24 23:04:31
-m00150,09/02/2015,60+,concession,b07,zz43xf,members.csv,2026-12-24 23:04:31
-m00151,24/12/2024,18-34,standard,b06,zz1 4tf,members.csv,2026-12-24 23:04:31
-m00152,03/08/2015,35-59,standard,b03,,members.csv,2026-12-24 23:04:31
-m00153,22/06/2021,35-59,standard,b04,zz8 1yw,members.csv,2026-12-24 23:04:31
-m00154,03/10/2018,18-34,standard,b02,zz8 2fq,members.csv,2026-12-24 23:04:31
-m00155,31/03/2022,35-59,standard,b03,zz1 2ly,members.csv,2026-12-24 23:04:31
-m00156,20/02/2024,under 12,junior,b06,zz4 6dy,members.csv,2026-12-24 23:04:31
-m00157,23/10/2022,35-59,standard,b06,zz4 6qg,members.csv,2026-12-24 23:04:31
-m00158,26/12/2019,12-17,junior,b02,zz9 7rj,members.csv,2026-12-24 23:04:31
-m00159,15/09/2015,under 12,junior,b01,zz5 5rz,members.csv,2026-12-24 23:04:31
-m00160,15/06/2019,60+,standard,b06,zz9 3tx,members.csv,2026-12-24 23:04:31
-m00161,23/12/2019,60+,concession,b06,zz3 7uj,members.csv,2026-12-24 23:04:31
-m00162,08/04/2018,18-34,standard,b04,zz3 8dx,members.csv,2026-12-24 23:04:31
-m00163,23/03/2016,18-34,standard,b01,zz7 2ng,members.csv,2026-12-24 23:04:31
-m00164,08/10/2025,35-59,standard,b01,zz9 7bb,members.csv,2026-12-24 23:04:31
-m00165,10/04/2021,35-59,standard,b07,zz7 1nb,members.csv,2026-12-24 23:04:31
-m00166,08/01/2020,35-59,standard,b04,zz7 4bn,members.csv,2026-12-24 23:04:31
-m00167,20/06/2023,60+,concession,b05,zz2 6hp,members.csv,2026-12-24 23:04:31
-m00168,03/02/2018,12-17,junior,b03,zz4 5hj,members.csv,2026-12-24 23:04:31
-m00169,19/06/2021,12-17,junior,b07,zz5 5wu,members.csv,2026-12-24 23:04:31
-m00170,26/12/2015,18-34,standard,b05,zz3 1xq,members.csv,2026-12-24 23:04:31
-m00171,18/02/2017,12-17,junior,b08,zz6 3fq,members.csv,2026-12-24 23:04:31
-m00172,27/07/2023,35-59,standard,b01,zz6 2ub,members.csv,2026-12-24 23:04:31
-m00173,13/10/2020,60+,concession,b02,zz72dt,members.csv,2026-12-24 23:04:31
-m00174,16/05/2024,35-59,standard,b03,zz8 8jz,members.csv,2026-12-24 23:04:31
-m00175,29/05/2016,12-17,junior,b03,zz6 4eh,members.csv,2026-12-24 23:04:31
-m00176,21/07/2024,18-34,standard,b03,,members.csv,2026-12-24 23:04:31
-m00177,30/08/2016,under 12,junior,b03,zz7 2qh,members.csv,2026-12-24 23:04:31
-m00178,02/05/2016,18-34,standard,b01,zz6 8wh,members.csv,2026-12-24 23:04:31
-m00179,25/03/2022,35-59,standard,b01,zz3 4bp,members.csv,2026-12-24 23:04:31
-m00180,27/07/2021,35-59,standard,b05,zz9 2af,members.csv,2026-12-24 23:04:31
-m00181,12/03/2021,60+,standard,b07,,members.csv,2026-12-24 23:04:31
-m00182,14/01/2023,under 12,junior,b04,zz3 3ej,members.csv,2026-12-24 23:04:31
-m00183,03/01/2022,under 12,junior,b01,zz9 9sj,members.csv,2026-12-24 23:04:31
-m00184,22/11/2015,12-17,junior,b02,zz16ag,members.csv,2026-12-24 23:04:31
-m00185,20/04/2021,60+,concession,b07,zz3 1ja,members.csv,2026-12-24 23:04:31
-m00186,31/07/2020,12-17,junior,b03,zz2 1fl,members.csv,2026-12-24 23:04:31
-m00187,13/03/2020,18-34,standard,b02,zz9 9sw,members.csv,2026-12-24 23:04:31
-m00188,06/05/2018,under 12,junior,b01,zz4 8pr,members.csv,2026-12-24 23:04:31
-m00189,27/02/2024,18-34,standard,b06,zz87we,members.csv,2026-12-24 23:04:31
-m00190,30/06/2020,35-59,standard,b02,zz4 2du,members.csv,2026-12-24 23:04:31
-m00191,13/10/2025,under 12,junior,b06,zz6 4fg,members.csv,2026-12-24 23:04:31
-m00192,08/04/2022,18-34,standard,b02,zz3 3qn,members.csv,2026-12-24 23:04:31
-m00193,18/07/2025,60+,concession,b03,zz1 9dq,members.csv,2026-12-24 23:04:31
-m00194,28/11/2023,12-17,junior,b02,zz3 9jr,members.csv,2026-12-24 23:04:31
-m00195,10/07/2017,35-59,standard,b05,zz8 9ln,members.csv,2026-12-24 23:04:31
-m00196,11/10/2019,12-17,junior,b06,zz8 1gq,members.csv,2026-12-24 23:04:31
-m00197,09/03/2017,35-59,standard,b07,zz8 2xr,members.csv,2026-12-24 23:04:31
-m00198,13/09/2016,18-34,standard,b07,,members.csv,2026-12-24 23:04:31
-m00199,09/05/2023,under 12,junior,b03,zz61yb,members.csv,2026-12-24 23:04:31
-m00200,18/12/2022,35-59,standard,b03,zz9 4ww,members.csv,2026-12-24 23:04:31
-m00201,11/05/2024,12-17,junior,b01,zz8 9zh,members.csv,2026-12-24 23:04:31
-m00202,01/06/2016,18-34,standard,b05,zz4 2jx,members.csv,2026-12-24 23:04:31
-m00203,08/08/2022,35-59,standard,b03,zz9 4xy,members.csv,2026-12-24 23:04:31
-m00204,19/07/2018,35-59,standard,b03,zz7 9ej,members.csv,2026-12-24 23:04:31
-m00205,27/02/2016,35-59,standard,b04,zz1 3yp,members.csv,2026-12-24 23:04:31
-m00206,16/09/2024,18-34,standard,b02,zz4 8we,members.csv,2026-12-24 23:04:31
-m00207,24/09/2024,under 12,junior,b01,zz35jw,members.csv,2026-12-24 23:04:31
-m00208,28/07/2021,35-59,standard,b07,zz89pt,members.csv,2026-12-24 23:04:31
-m00209,17/01/2022,60+,standard,b02,,members.csv,2026-12-24 23:04:31
-m00210,10/12/2020,under 12,junior,b03,,members.csv,2026-12-24 23:04:31
-m00211,02/12/2020,60+,standard,b01,zz18bx,members.csv,2026-12-24 23:04:31
-m00212,31/01/2023,60+,standard,b06,zz2 2rq,members.csv,2026-12-24 23:04:31
-m00213,15/06/2017,35-59,standard,b01,zz3 4ba,members.csv,2026-12-24 23:04:31
-m00214,04/01/2022,18-34,standard,b02,zz9 7yw,members.csv,2026-12-24 23:04:31
-m00215,30/06/2015,12-17,junior,b03,zz2 8qs,members.csv,2026-12-24 23:04:31
-m00216,08/08/2015,under 12,junior,b05,zz3 2be,members.csv,2026-12-24 23:04:31
-m00217,21/10/2020,35-59,standard,b07,zz1 1sg,members.csv,2026-12-24 23:04:31
-m00218,05/04/2023,18-34,standard,b02,,members.csv,2026-12-24 23:04:31
-m00219,09/10/2021,12-17,junior,b07,zz3 2jb,members.csv,2026-12-24 23:04:31
-m00220,13/01/2018,60+,standard,b05,zz5 8tq,members.csv,2026-12-24 23:04:31
-m00221,25/01/2025,60+,concession,b06,zz8 4wu,members.csv,2026-12-24 23:04:31
-m00222,20/12/2017,35-59,standard,b02,zz2 1xd,members.csv,2026-12-24 23:04:31
-m00223,04/08/2024,60+,concession,b01,zz6 2yy,members.csv,2026-12-24 23:04:31
-m00224,24/01/2025,18-34,standard,b08,zz9 1de,members.csv,2026-12-24 23:04:31
-m00225,27/10/2024,35-59,standard,b04,zz7 4uy,members.csv,2026-12-24 23:04:31
-m00226,22/10/2020,35-59,standard,b03,zz2 8gu,members.csv,2026-12-24 23:04:31
-m00227,11/11/2021,35-59,standard,b08,zz5 5zu,members.csv,2026-12-24 23:04:31
-m00228,12/05/2022,35-59,standard,b01,zz1 4dq,members.csv,2026-12-24 23:04:31
-m00229,12/06/2022,35-59,standard,b07,zz1 7rf,members.csv,2026-12-24 23:04:31
-m00230,12/06/2022,18-34,standard,b07,zz9 6xl,members.csv,2026-12-24 23:04:31
-m00231,13/11/2018,35-59,standard,b04,zz7 7zl,members.csv,2026-12-24 23:04:31
-m00232,07/10/2015,35-59,standard,b07,zz9 2wd,members.csv,2026-12-24 23:04:31
-m00233,05/04/2017,18-34,standard,b03,zz2 8sz,members.csv,2026-12-24 23:04:31
-m00234,28/06/2015,18-34,standard,b05,zz2 6pa,members.csv,2026-12-24 23:04:31
-m00235,06/03/2024,12-17,junior,b02,zz5 8ju,members.csv,2026-12-24 23:04:31
-m00236,15/08/2021,35-59,standard,b07,zz5 6bx,members.csv,2026-12-24 23:04:31
-m00237,05/09/2016,under 12,junior,b05,zz4 9yn,members.csv,2026-12-24 23:04:31
-m00238,21/03/2017,12-17,junior,b07,zz4 9bq,members.csv,2026-12-24 23:04:31
-m00239,11/05/2022,18-34,standard,b02,zz9 5du,members.csv,2026-12-24 23:04:31
-m00240,09/08/2017,18-34,standard,b01,zz8 2zp,members.csv,2026-12-24 23:04:31
-m00241,31/12/2023,35-59,standard,b07,zz5 6hl,members.csv,2026-12-24 23:04:31
-m00242,25/01/2015,18-34,standard,b02,zz99ej,members.csv,2026-12-24 23:04:31
-m00243,01/03/2020,12-17,junior,b07,zz3 3dr,members.csv,2026-12-24 23:04:31
-m00244,20/05/2016,60+,concession,b03,zz7 6yj,members.csv,2026-12-24 23:04:31
-m00245,26/05/2023,35-59,standard,b05,,members.csv,2026-12-24 23:04:31
-m00246,13/12/2017,12-17,junior,b07,zz7 2lz,members.csv,2026-12-24 23:04:31
-m00247,21/07/2018,35-59,standard,b07,zz3 9xb,members.csv,2026-12-24 23:04:31
-m00248,23/04/2017,18-34,standard,b05,zz4 2de,members.csv,2026-12-24 23:04:31
-m00249,02/11/2021,18-34,standard,b03,,members.csv,2026-12-24 23:04:31
-m00250,26/07/2023,under 12,junior,b07,zz6 3hq,members.csv,2026-12-24 23:04:31
-m00251,05/05/2024,18-34,standard,b04,zz9 8fq,members.csv,2026-12-24 23:04:31
-m00252,04/03/2020,18-34,standard,b05,zz2 4xd,members.csv,2026-12-24 23:04:31
-m00253,03/07/2024,35-59,standard,b01,zz3 5pr,members.csv,2026-12-24 23:04:31
-m00254,07/02/2025,under 12,junior,b08,zz5 6hs,members.csv,2026-12-24 23:04:31
-m00255,05/02/2025,18-34,standard,b01,zz8 4rs,members.csv,2026-12-24 23:04:31
-m00256,28/11/2023,60+,concession,b01,zz4 1jg,members.csv,2026-12-24 23:04:31
-m00257,18/10/2025,35-59,standard,b01,zz1 4te,members.csv,2026-12-24 23:04:31
-m00258,25/01/2024,35-59,standard,b06,zz3 5zz,members.csv,2026-12-24 23:04:31
-m00259,01/08/2022,35-59,standard,b01,,members.csv,2026-12-24 23:04:31
-m00260,10/02/2020,18-34,standard,b03,zz17fx,members.csv,2026-12-24 23:04:31
-m00261,31/08/2017,60+,standard,b07,zz4 2as,members.csv,2026-12-24 23:04:31
-m00262,26/01/2019,under 12,junior,b07,zz9 8sp,members.csv,2026-12-24 23:04:31
-m00263,12/03/2015,35-59,standard,b06,zz3 7qn,members.csv,2026-12-24 23:04:31
-m00264,16/07/2019,60+,standard,b07,zz6 9fn,members.csv,2026-12-24 23:04:31
-m00265,30/04/2022,12-17,junior,b01,,members.csv,2026-12-24 23:04:31
-m00266,28/06/2022,60+,standard,b04,zz3 9jx,members.csv,2026-12-24 23:04:31
-m00267,29/05/2022,12-17,junior,b01,zz2 6dd,members.csv,2026-12-24 23:04:31
-m00268,24/12/2022,60+,standard,b05,zz5 6eh,members.csv,2026-12-24 23:04:31
-m00269,01/07/2017,18-34,standard,b05,zz6 7lp,members.csv,2026-12-24 23:04:31
-m00270,02/12/2016,under 12,junior,b01,zz7 7wt,members.csv,2026-12-24 23:04:31
-m00271,11/10/2019,35-59,standard,b06,zz9 6lw,members.csv,2026-12-24 23:04:31
-m00272,14/05/2025,35-59,standard,b03,zz45px,members.csv,2026-12-24 23:04:31
-m00273,17/04/2022,18-34,standard,b03,zz6 4uu,members.csv,2026-12-24 23:04:31
-m00274,25/04/2022,under 12,junior,b02,zz9 4lp,members.csv,2026-12-24 23:04:31
-m00275,13/04/2018,18-34,standard,b01,zz6 4qe,members.csv,2026-12-24 23:04:31
-m00276,03/07/2018,35-59,standard,b03,zz5 7zj,members.csv,2026-12-24 23:04:31
-m00277,21/12/2017,35-59,standard,b01,zz6 6pw,members.csv,2026-12-24 23:04:31
-m00278,27/05/2024,18-34,standard,b03,zz2 4wu,members.csv,2026-12-24 23:04:31
-m00279,14/10/2025,60+,concession,b05,,members.csv,2026-12-24 23:04:31
-m00280,30/12/2020,18-34,standard,b03,zz1 9hh,members.csv,2026-12-24 23:04:31
-m00281,19/10/2018,35-59,standard,b02,zz3 3nu,members.csv,2026-12-24 23:04:31
-m00282,27/06/2020,12-17,junior,b05,zz9 4df,members.csv,2026-12-24 23:04:31
-m00283,19/02/2015,35-59,standard,b01,zz6 4dt,members.csv,2026-12-24 23:04:31
-m00284,16/03/2019,60+,concession,b05,zz4 9pp,members.csv,2026-12-24 23:04:31
-m00285,26/12/2022,35-59,standard,b04,zz7 5ls,members.csv,2026-12-24 23:04:31
-m00286,30/04/2024,35-59,standard,b07,,members.csv,2026-12-24 23:04:31
-m00287,21/08/2015,35-59,standard,b02,zz12eu,members.csv,2026-12-24 23:04:31
-m00288,29/09/2019,18-34,standard,b05,zz9 5gy,members.csv,2026-12-24 23:04:31
-m00289,14/06/2021,18-34,standard,b05,zz5 6uf,members.csv,2026-12-24 23:04:31
-m00290,06/06/2019,35-59,standard,b01,zz4 9wy,members.csv,2026-12-24 23:04:31
-m00291,30/09/2024,35-59,standard,b06,zz1 3jf,members.csv,2026-12-24 23:04:31
-m00292,30/03/2018,35-59,standard,b03,zz5 3gt,members.csv,2026-12-24 23:04:31
-m00293,08/08/2017,60+,standard,b03,zz3 8qf,members.csv,2026-12-24 23:04:31
-m00294,16/12/2021,12-17,junior,b03,,members.csv,2026-12-24 23:04:31
-m00295,11/09/2025,35-59,standard,b03,zz92et,members.csv,2026-12-24 23:04:31
-m00296,01/05/2016,12-17,junior,b08,zz8 2gr,members.csv,2026-12-24 23:04:31
-m00297,18/09/2025,35-59,standard,b01,zz9 7zj,members.csv,2026-12-24 23:04:31
-m00298,17/05/2022,60+,concession,b05,zz6 1nx,members.csv,2026-12-24 23:04:31
-m00299,28/06/2021,35-59,standard,b01,zz4 9nw,members.csv,2026-12-24 23:04:31
-m00300,21/11/2018,12-17,junior,b05,zz6 3hy,members.csv,2026-12-24 23:04:31
-m00301,30/05/2021,18-34,standard,b02,zz5 4wq,members.csv,2026-12-24 23:04:31
-m00302,18/05/2025,35-59,standard,b01,zz5 2xq,members.csv,2026-12-24 23:04:31
-m00303,28/12/2024,60+,standard,b01,zz3 5rf,members.csv,2026-12-24 23:04:31
-m00304,31/08/2023,18-34,standard,b02,zz7 6dw,members.csv,2026-12-24 23:04:31
-m00305,27/10/2016,60+,concession,b06,zz1 2py,members.csv,2026-12-24 23:04:31
-m00306,19/07/2025,60+,concession,b02,zz3 7ss,members.csv,2026-12-24 23:04:31
-m00307,25/01/2024,18-34,standard,b02,zz1 5br,members.csv,2026-12-24 23:04:31
-m00308,10/09/2020,18-34,standard,b05,zz2 1sb,members.csv,2026-12-24 23:04:31
-m00309,26/04/2024,18-34,standard,b03,zz4 7qy,members.csv,2026-12-24 23:04:31
-m00310,02/12/2023,18-34,standard,b05,zz66en,members.csv,2026-12-24 23:04:31
-m00311,17/12/2015,under 12,junior,b01,zz5 8hy,members.csv,2026-12-24 23:04:31
-m00312,21/02/2020,60+,concession,b05,zz4 3fq,members.csv,2026-12-24 23:04:31
-m00313,22/02/2019,18-34,standard,b02,zz6 9ha,members.csv,2026-12-24 23:04:31
-m00314,30/11/2022,60+,standard,b08,zz6 5nh,members.csv,2026-12-24 23:04:31
-m00315,28/01/2019,35-59,standard,b06,zz8 7ls,members.csv,2026-12-24 23:04:31
-m00316,13/04/2017,18-34,standard,b08,zz3 7jt,members.csv,2026-12-24 23:04:31
-m00317,23/01/2018,60+,concession,b02,zz9 3lq,members.csv,2026-12-24 23:04:31
-m00318,03/01/2022,18-34,standard,b05,zz5 3sn,members.csv,2026-12-24 23:04:31
-m00319,27/03/2022,under 12,junior,b07,zz8 2ba,members.csv,2026-12-24 23:04:31
-m00320,16/05/2018,18-34,standard,b02,zz4 2wd,members.csv,2026-12-24 23:04:31
-m00321,16/10/2018,35-59,standard,b06,zz6 1au,members.csv,2026-12-24 23:04:31
-m00322,13/12/2019,18-34,standard,b06,zz7 9ju,members.csv,2026-12-24 23:04:31
-m00323,27/05/2021,18-34,standard,b06,zz5 5pa,members.csv,2026-12-24 23:04:31
-m00324,27/05/2018,60+,standard,b02,zz9 9ut,members.csv,2026-12-24 23:04:31
-m00325,24/07/2023,under 12,junior,b01,zz3 3fd,members.csv,2026-12-24 23:04:31
-m00326,07/04/2017,35-59,standard,b04,zz5 6as,members.csv,2026-12-24 23:04:31
-m00327,08/02/2024,35-59,standard,b01,zz2 6jw,members.csv,2026-12-24 23:04:31
-m00328,16/06/2025,under 12,junior,b04,zz1 7jj,members.csv,2026-12-24 23:04:31
-m00329,25/05/2024,35-59,standard,b06,zz6 1ha,members.csv,2026-12-24 23:04:31
-m00330,26/03/2019,under 12,junior,b05,zz4 2zh,members.csv,2026-12-24 23:04:31
-m00331,15/02/2018,60+,concession,b07,zz8 4dp,members.csv,2026-12-24 23:04:31
-m00332,01/02/2015,18-34,standard,b06,zz7 5ft,members.csv,2026-12-24 23:04:31
-m00333,31/05/2021,35-59,standard,b07,zz3 7gy,members.csv,2026-12-24 23:04:31
-m00334,03/01/2015,60+,concession,b07,zz3 1fy,members.csv,2026-12-24 23:04:31
-m00335,29/03/2018,35-59,standard,b01,zz8 4jq,members.csv,2026-12-24 23:04:31
-m00336,02/07/2017,35-59,standard,b01,zz4 1dn,members.csv,2026-12-24 23:04:31
-m00337,19/03/2019,12-17,junior,b07,zz3 8eb,members.csv,2026-12-24 23:04:31
-m00338,20/11/2022,60+,standard,b05,zz9 1wz,members.csv,2026-12-24 23:04:31
-m00339,19/11/2023,60+,concession,b06,zz7 9nq,members.csv,2026-12-24 23:04:31
-m00340,08/11/2020,18-34,standard,b03,zz6 7df,members.csv,2026-12-24 23:04:31
-m00341,15/11/2020,18-34,standard,b03,zz2 6ux,members.csv,2026-12-24 23:04:31
-m00342,16/12/2017,under 12,junior,b02,zz21ye,members.csv,2026-12-24 23:04:31
-m00343,02/05/2020,60+,standard,b03,zz1 9tu,members.csv,2026-12-24 23:04:31
-m00344,14/12/2023,35-59,standard,b05,zz3 4jt,members.csv,2026-12-24 23:04:31
-m00345,08/07/2018,18-34,standard,b02,zz6 8bw,members.csv,2026-12-24 23:04:31
-m00346,04/08/2017,under 12,junior,b04,zz1 8rf,members.csv,2026-12-24 23:04:31
-m00347,06/04/2018,18-34,standard,b08,zz9 9ah,members.csv,2026-12-24 23:04:31
-m00348,23/07/2024,35-59,standard,b05,zz3 9zw,members.csv,2026-12-24 23:04:31
-m00349,31/07/2021,18-34,standard,b01,zz4 8tf,members.csv,2026-12-24 23:04:31
-m00350,08/01/2021,60+,standard,b06,zz3 2ae,members.csv,2026-12-24 23:04:31
-m00351,29/07/2019,12-17,junior,b08,zz1 7xe,members.csv,2026-12-24 23:04:31
-m00352,25/02/2018,60+,standard,b05,zz1 4yl,members.csv,2026-12-24 23:04:31
-m00353,13/10/2025,18-34,standard,b06,zz9 5jg,members.csv,2026-12-24 23:04:31
-m00354,16/08/2020,under 12,junior,b02,zz9 6wx,members.csv,2026-12-24 23:04:31
-m00355,03/09/2023,35-59,standard,b05,zz7 1lg,members.csv,2026-12-24 23:04:31
-m00356,21/03/2016,under 12,junior,b07,zz5 9ds,members.csv,2026-12-24 23:04:31
-m00357,02/01/2025,60+,standard,b05,zz6 1ez,members.csv,2026-12-24 23:04:31
-m00358,16/11/2023,18-34,standard,b01,zz3 1wb,members.csv,2026-12-24 23:04:31
-m00359,02/04/2024,18-34,standard,b01,zz6 2sr,members.csv,2026-12-24 23:04:31
-m00360,05/11/2021,35-59,standard,b01,zz8 1sz,members.csv,2026-12-24 23:04:31
-m00361,13/05/2022,under 12,junior,b01,zz87ss,members.csv,2026-12-24 23:04:31
-m00362,19/08/2024,35-59,standard,b02,zz1 1ty,members.csv,2026-12-24 23:04:31
-m00363,11/07/2020,18-34,standard,b01,zz8 3et,members.csv,2026-12-24 23:04:31
-m00364,31/03/2022,60+,concession,b07,zz4 9tp,members.csv,2026-12-24 23:04:31
-m00365,09/03/2025,35-59,standard,b01,zz2 1gy,members.csv,2026-12-24 23:04:31
-m00366,28/04/2018,18-34,standard,b07,zz1 5rr,members.csv,2026-12-24 23:04:31
-m00367,24/03/2022,60+,standard,b07,zz5 8wj,members.csv,2026-12-24 23:04:31
-m00368,16/04/2021,35-59,standard,b05,zz7 1xd,members.csv,2026-12-24 23:04:31
-m00369,12/08/2024,35-59,standard,b02,zz5 3qt,members.csv,2026-12-24 23:04:31
-m00370,14/06/2023,60+,concession,b03,zz9 8te,members.csv,2026-12-24 23:04:31
-m00371,16/09/2017,35-59,standard,b02,zz3 2xl,members.csv,2026-12-24 23:04:31
-m00372,16/11/2023,35-59,standard,b01,zz9 1wq,members.csv,2026-12-24 23:04:31
-m00373,16/05/2021,18-34,standard,b03,zz6 1bz,members.csv,2026-12-24 23:04:31
-m00374,30/04/2021,60+,concession,b01,zz7 2yd,members.csv,2026-12-24 23:04:31
-m00375,12/01/2016,12-17,junior,b07,zz5 8gw,members.csv,2026-12-24 23:04:31
-m00376,24/06/2017,60+,concession,b04,zz4 4wg,members.csv,2026-12-24 23:04:31
-m00377,18/07/2023,under 12,junior,b01,zz4 5st,members.csv,2026-12-24 23:04:31
-m00378,22/04/2021,35-59,standard,b06,zz3 6bh,members.csv,2026-12-24 23:04:31
-m00379,29/12/2018,60+,concession,b05,zz5 8gb,members.csv,2026-12-24 23:04:31
-m00380,04/06/2022,35-59,standard,b01,zz5 5qy,members.csv,2026-12-24 23:04:31
-m00381,06/08/2021,18-34,standard,b05,zz7 4pq,members.csv,2026-12-24 23:04:31
-m00382,24/09/2016,18-34,standard,b03,zz4 4uw,members.csv,2026-12-24 23:04:31
-m00383,22/12/2022,35-59,standard,b07,zz9 9eg,members.csv,2026-12-24 23:04:31
-m00384,08/06/2025,60+,standard,b07,zz7 8qb,members.csv,2026-12-24 23:04:31
-m00385,25/09/2019,18-34,standard,b06,zz9 1ee,members.csv,2026-12-24 23:04:31
-m00386,08/11/2022,18-34,standard,b06,zz8 3ja,members.csv,2026-12-24 23:04:31
-m00387,20/08/2017,18-34,standard,b07,zz6 2se,members.csv,2026-12-24 23:04:31
-m00388,19/04/2016,35-59,standard,b02,zz6 5wz,members.csv,2026-12-24 23:04:31
-m00389,04/11/2016,under 12,junior,b05,zz7 5az,members.csv,2026-12-24 23:04:31
-m00390,22/09/2016,60+,standard,b03,zz8 9wb,members.csv,2026-12-24 23:04:31
-m00391,23/03/2015,35-59,standard,b06,zz5 3bt,members.csv,2026-12-24 23:04:31
-m00392,20/02/2021,35-59,standard,b01,zz3 2zh,members.csv,2026-12-24 23:04:31
-m00393,31/01/2020,35-59,standard,b02,zz9 6td,members.csv,2026-12-24 23:04:31
-m00394,07/07/2016,12-17,junior,b01,zz9 6nf,members.csv,2026-12-24 23:04:31
-m00395,02/09/2024,60+,concession,b01,zz5 6bx,members.csv,2026-12-24 23:04:31
-m00396,01/07/2020,18-34,standard,b08,zz4 1ng,members.csv,2026-12-24 23:04:31
-m00397,11/03/2018,60+,concession,b05,zz7 6ye,members.csv,2026-12-24 23:04:31
-m00398,03/06/2021,18-34,standard,b08,zz3 2uw,members.csv,2026-12-24 23:04:31
-m00399,17/05/2017,60+,standard,b04,,members.csv,2026-12-24 23:04:31
-m00400,21/06/2025,60+,standard,b01,zz8 5hd,members.csv,2026-12-24 23:04:31
-m00401,08/01/2025,under 12,junior,b01,zz6 5tg,members.csv,2026-12-24 23:04:31
-m00402,30/11/2018,60+,concession,b01,zz3 3tu,members.csv,2026-12-24 23:04:31
-m00403,09/04/2023,60+,concession,b06,zz6 2ty,members.csv,2026-12-24 23:04:31
-m00404,10/03/2018,18-34,standard,b01,zz7 5rp,members.csv,2026-12-24 23:04:31
-m00405,08/08/2024,35-59,standard,b06,zz4 9wg,members.csv,2026-12-24 23:04:31
-m00406,09/04/2023,35-59,standard,b01,zz8 2wx,members.csv,2026-12-24 23:04:31
-m00407,08/12/2015,12-17,junior,b02,zz41qh,members.csv,2026-12-24 23:04:31
-m00408,04/06/2019,18-34,standard,b05,zz4 3bu,members.csv,2026-12-24 23:04:31
-m00409,01/04/2015,under 12,junior,b02,zz56eg,members.csv,2026-12-24 23:04:31
-m00410,15/09/2020,12-17,junior,b06,zz5 9ba,members.csv,2026-12-24 23:04:31
-m00411,20/12/2024,35-59,standard,b04,zz9 9fw,members.csv,2026-12-24 23:04:31
-m00412,23/01/2023,60+,standard,b02,zz3 5ay,members.csv,2026-12-24 23:04:31
-m00413,20/02/2016,18-34,standard,b08,zz5 1uu,members.csv,2026-12-24 23:04:31
-m00414,26/01/2019,under 12,junior,b01,zz8 9ln,members.csv,2026-12-24 23:04:31
-m00415,01/04/2023,35-59,standard,b05,zz1 5jb,members.csv,2026-12-24 23:04:31
-m00416,07/05/2024,60+,standard,b02,,members.csv,2026-12-24 23:04:31
-m00417,08/07/2016,under 12,junior,b05,zz6 3qx,members.csv,2026-12-24 23:04:31
-m00418,24/10/2016,12-17,junior,b01,zz36xy,members.csv,2026-12-24 23:04:31
-m00419,13/07/2017,35-59,standard,b05,zz2 4zy,members.csv,2026-12-24 23:04:31
-m00420,09/12/2024,under 12,junior,b02,zz7 3bh,members.csv,2026-12-24 23:04:31
-m00421,17/08/2019,35-59,standard,b04,zz2 6gh,members.csv,2026-12-24 23:04:31
-m00422,17/02/2021,18-34,standard,b07,zz8 9da,members.csv,2026-12-24 23:04:31
-m00423,26/08/2025,18-34,standard,b07,zz3 1rj,members.csv,2026-12-24 23:04:31
-m00424,23/05/2022,under 12,junior,b07,zz2 6bl,members.csv,2026-12-24 23:04:31
-m00425,11/07/2024,18-34,standard,b08,zz6 5xh,members.csv,2026-12-24 23:04:31
-m00426,28/03/2024,18-34,standard,b01,zz8 6xs,members.csv,2026-12-24 23:04:31
-m00427,09/01/2015,35-59,standard,b01,zz8 9yg,members.csv,2026-12-24 23:04:31
-m00428,24/04/2024,60+,concession,b01,zz4 9ex,members.csv,2026-12-24 23:04:31
-m00429,24/08/2015,35-59,standard,b04,zz4 4yj,members.csv,2026-12-24 23:04:31
-m00430,02/04/2020,12-17,junior,b04,zz6 9lj,members.csv,2026-12-24 23:04:31
-m00431,24/10/2022,18-34,standard,b04,zz6 9lf,members.csv,2026-12-24 23:04:31
-m00432,09/07/2017,18-34,standard,b02,zz5 5tl,members.csv,2026-12-24 23:04:31
-m00433,28/11/2023,under 12,junior,b01,zz2 4gd,members.csv,2026-12-24 23:04:31
-m00434,22/08/2018,60+,concession,b06,zz3 9hw,members.csv,2026-12-24 23:04:31
-m00435,12/01/2017,35-59,standard,b01,zz7 5fy,members.csv,2026-12-24 23:04:31
-m00436,22/03/2020,60+,concession,b07,zz43tl,members.csv,2026-12-24 23:04:31
-m00437,09/11/2018,under 12,junior,b06,zz79nn,members.csv,2026-12-24 23:04:31
-m00438,07/12/2023,60+,standard,b01,,members.csv,2026-12-24 23:04:31
-m00439,12/08/2017,60+,standard,b08,zz1 5xp,members.csv,2026-12-24 23:04:31
-m00440,21/10/2020,18-34,standard,b04,zz3 1ft,members.csv,2026-12-24 23:04:31
-m00441,22/02/2021,18-34,standard,b05,zz7 4ue,members.csv,2026-12-24 23:04:31
-m00442,12/01/2018,60+,standard,b01,zz2 8bt,members.csv,2026-12-24 23:04:31
-m00443,07/05/2017,35-59,standard,b01,zz95aj,members.csv,2026-12-24 23:04:31
-m00444,22/01/2025,60+,concession,b01,zz9 4jd,members.csv,2026-12-24 23:04:31
-m00445,25/11/2016,35-59,standard,b04,zz3 9hq,members.csv,2026-12-24 23:04:31
-m00446,01/02/2018,60+,concession,b01,zz5 4ft,members.csv,2026-12-24 23:04:31
-m00447,04/02/2019,35-59,standard,b07,zz7 1en,members.csv,2026-12-24 23:04:31
-m00448,30/06/2017,35-59,standard,b04,zz5 7bj,members.csv,2026-12-24 23:04:31
-m00449,17/02/2019,18-34,standard,b02,zz2 9xf,members.csv,2026-12-24 23:04:31
-m00450,23/10/2020,35-59,standard,b01,zz5 2zh,members.csv,2026-12-24 23:04:31
-m00451,05/12/2018,35-59,standard,b06,zz9 3yy,members.csv,2026-12-24 23:04:31
-m00452,24/11/2015,60+,concession,b04,zz7 3xd,members.csv,2026-12-24 23:04:31
-m00453,07/01/2022,18-34,standard,b01,zz2 1da,members.csv,2026-12-24 23:04:31
-m00454,30/12/2018,35-59,standard,b04,zz7 7rb,members.csv,2026-12-24 23:04:31
-m00455,15/07/2015,35-59,standard,b05,zz2 6af,members.csv,2026-12-24 23:04:31
-m00456,24/12/2023,under 12,junior,b05,zz6 5gf,members.csv,2026-12-24 23:04:31
-m00457,29/05/2024,60+,standard,b08,zz5 9nx,members.csv,2026-12-24 23:04:31
-m00458,29/11/2017,35-59,standard,b01,,members.csv,2026-12-24 23:04:31
-m00459,03/03/2018,18-34,standard,b01,zz4 3sg,members.csv,2026-12-24 23:04:31
-m00460,28/02/2023,18-34,standard,b06,zz1 9yj,members.csv,2026-12-24 23:04:31
-m00461,14/09/2018,60+,standard,b03,zz1 2pg,members.csv,2026-12-24 23:04:31
-m00462,17/09/2016,35-59,standard,b03,zz5 7xr,members.csv,2026-12-24 23:04:31
-m00463,25/02/2022,18-34,standard,b08,zz3 7sz,members.csv,2026-12-24 23:04:31
-m00464,25/05/2025,35-59,standard,b06,zz8 9ey,members.csv,2026-12-24 23:04:31
-m00465,16/03/2017,18-34,standard,b03,zz5 1ex,members.csv,2026-12-24 23:04:31
-m00466,19/07/2025,60+,concession,b06,zz7 4wq,members.csv,2026-12-24 23:04:31
-m00467,31/05/2023,under 12,junior,b02,zz6 7wr,members.csv,2026-12-24 23:04:31
-m00468,01/06/2024,35-59,standard,b06,zz3 5pg,members.csv,2026-12-24 23:04:31
-m00469,31/01/2017,under 12,junior,b07,zz3 7wf,members.csv,2026-12-24 23:04:31
-m00470,31/08/2021,12-17,junior,b03,zz66xh,members.csv,2026-12-24 23:04:31
-m00471,29/09/2021,under 12,junior,b01,zz8 6ue,members.csv,2026-12-24 23:04:31
-m00472,01/12/2019,60+,standard,b04,zz53pw,members.csv,2026-12-24 23:04:31
-m00473,05/06/2016,60+,concession,b04,zz6 1db,members.csv,2026-12-24 23:04:31
-m00474,26/06/2025,18-34,standard,b02,zz3 4pa,members.csv,2026-12-24 23:04:31
-m00475,09/10/2015,60+,standard,b01,zz7 9un,members.csv,2026-12-24 23:04:31
-m00476,29/01/2018,under 12,junior,b03,zz8 4fg,members.csv,2026-12-24 23:04:31
-m00477,06/02/2015,60+,standard,b03,zz4 1fy,members.csv,2026-12-24 23:04:31
-m00478,02/02/2019,35-59,standard,b01,zz6 7ww,members.csv,2026-12-24 23:04:31
-m00479,29/05/2021,18-34,standard,b07,zz5 3xz,members.csv,2026-12-24 23:04:31
-m00480,01/01/2025,35-59,standard,b02,zz2 4qg,members.csv,2026-12-24 23:04:31
-m00481,22/07/2020,60+,concession,b03,zz5 2wr,members.csv,2026-12-24 23:04:31
-m00482,26/05/2025,12-17,junior,b01,zz2 5wd,members.csv,2026-12-24 23:04:31
-m00483,28/03/2017,18-34,standard,b01,zz9 6qr,members.csv,2026-12-24 23:04:31
-m00484,09/05/2018,under 12,junior,b03,zz7 5xf,members.csv,2026-12-24 23:04:31
-m00485,05/10/2023,18-34,standard,b04,zz9 4zx,members.csv,2026-12-24 23:04:31
-m00486,06/01/2018,35-59,standard,b06,zz8 8fl,members.csv,2026-12-24 23:04:31
-m00487,01/04/2018,under 12,junior,b07,zz7 8qd,members.csv,2026-12-24 23:04:31
-m00488,16/07/2017,18-34,standard,b08,zz6 7sn,members.csv,2026-12-24 23:04:31
-m00489,15/02/2024,35-59,standard,b03,zz59ly,members.csv,2026-12-24 23:04:31
-m00490,17/06/2022,18-34,standard,b03,zz3 7sq,members.csv,2026-12-24 23:04:31
-m00491,24/11/2018,12-17,junior,b08,zz1 8hb,members.csv,2026-12-24 23:04:31
-m00492,31/07/2025,60+,concession,b01,zz7 9ny,members.csv,2026-12-24 23:04:31
-m00493,19/08/2022,35-59,standard,b01,zz8 1ue,members.csv,2026-12-24 23:04:31
-m00494,16/03/2016,under 12,junior,b08,zz6 1jn,members.csv,2026-12-24 23:04:31
-m00495,20/04/2019,60+,concession,b07,zz7 1rd,members.csv,2026-12-24 23:04:31
-m00496,10/05/2017,18-34,standard,b05,zz76za,members.csv,2026-12-24 23:04:31
-m00497,03/09/2021,35-59,standard,b02,zz8 6gd,members.csv,2026-12-24 23:04:31
-m00498,07/11/2024,12-17,junior,b03,zz7 8fz,members.csv,2026-12-24 23:04:31
-m00499,28/09/2024,35-59,standard,b05,zz9 5ts,members.csv,2026-12-24 23:04:31
-m00500,02/11/2015,60+,concession,b04,zz7 3hf,members.csv,2026-12-24 23:04:31
-m00501,27/09/2015,60+,concession,b01,zz92dg,members.csv,2026-12-24 23:04:31
-m00502,17/11/2022,18-34,standard,b03,,members.csv,2026-12-24 23:04:31
-m00503,18/11/2023,35-59,standard,b01,zz5 8pr,members.csv,2026-12-24 23:04:31
-m00504,26/07/2024,35-59,standard,b02,zz9 5ua,members.csv,2026-12-24 23:04:31
-m00505,13/11/2019,35-59,standard,b06,zz8 4aq,members.csv,2026-12-24 23:04:31
-m00506,02/01/2024,60+,standard,b07,zz9 8ug,members.csv,2026-12-24 23:04:31
-m00507,02/08/2025,18-34,standard,b08,zz46wh,members.csv,2026-12-24 23:04:31
-m00508,21/08/2019,35-59,standard,b03,zz25pr,members.csv,2026-12-24 23:04:31
-m00509,17/11/2015,18-34,standard,b01,zz1 7ds,members.csv,2026-12-24 23:04:31
-m00510,24/06/2025,18-34,standard,b01,zz3 4hu,members.csv,2026-12-24 23:04:31
-m00511,20/06/2025,60+,standard,b03,zz4 5yu,members.csv,2026-12-24 23:04:31
-m00512,10/08/2021,18-34,standard,b07,zz7 7nf,members.csv,2026-12-24 23:04:31
-m00513,23/10/2023,35-59,standard,b08,zz9 6en,members.csv,2026-12-24 23:04:31
-m00514,15/12/2018,60+,concession,b01,zz4 2qp,members.csv,2026-12-24 23:04:31
-m00515,03/12/2020,60+,standard,b01,zz5 8pq,members.csv,2026-12-24 23:04:31
-m00516,15/01/2015,60+,standard,b08,,members.csv,2026-12-24 23:04:31
-m00517,02/05/2024,under 12,junior,b01,zz3 4fr,members.csv,2026-12-24 23:04:31
-m00518,22/03/2018,18-34,standard,b02,zz6 8dd,members.csv,2026-12-24 23:04:31
-m00519,04/04/2023,35-59,standard,b08,zz9 9et,members.csv,2026-12-24 23:04:31
-m00520,11/05/2022,60+,concession,b02,zz4 3ey,members.csv,2026-12-24 23:04:31
-m00521,09/12/2017,35-59,standard,b07,,members.csv,2026-12-24 23:04:31
-m00522,06/09/2019,12-17,junior,b05,zz7 3yt,members.csv,2026-12-24 23:04:31
-m00523,19/04/2024,60+,concession,b02,zz1 8uz,members.csv,2026-12-24 23:04:31
-m00524,15/10/2020,60+,concession,b04,zz8 8nh,members.csv,2026-12-24 23:04:31
-m00525,31/10/2017,35-59,standard,b04,zz31fw,members.csv,2026-12-24 23:04:31
-m00526,24/02/2016,60+,standard,b04,zz8 2bx,members.csv,2026-12-24 23:04:31
-m00527,07/07/2017,under 12,junior,b04,zz47pf,members.csv,2026-12-24 23:04:31
-m00528,28/08/2019,under 12,junior,b05,zz7 8tq,members.csv,2026-12-24 23:04:31
-m00529,15/01/2017,18-34,standard,b04,zz54qh,members.csv,2026-12-24 23:04:31
-m00530,24/02/2019,60+,standard,b01,zz6 4sl,members.csv,2026-12-24 23:04:31
-m00531,19/06/2023,60+,standard,b03,zz2 1qe,members.csv,2026-12-24 23:04:31
-m00532,23/02/2016,35-59,standard,b01,zz6 1fl,members.csv,2026-12-24 23:04:31
-m00533,22/10/2015,35-59,standard,b01,zz2 2ax,members.csv,2026-12-24 23:04:31
-m00534,01/05/2017,35-59,standard,b01,zz71dj,members.csv,2026-12-24 23:04:31
-m00535,05/07/2017,18-34,standard,b05,zz62ed,members.csv,2026-12-24 23:04:31
-m00536,08/07/2015,35-59,standard,b08,zz7 1rh,members.csv,2026-12-24 23:04:31
-m00537,11/06/2024,60+,concession,b05,,members.csv,2026-12-24 23:04:31
-m00538,12/08/2016,under 12,junior,b07,zz15zy,members.csv,2026-12-24 23:04:31
-m00539,09/04/2019,35-59,standard,b01,,members.csv,2026-12-24 23:04:31
-m00540,24/10/2020,under 12,junior,b01,zz1 3by,members.csv,2026-12-24 23:04:31
-m00541,13/08/2017,12-17,junior,b01,zz4 8eh,members.csv,2026-12-24 23:04:31
-m00542,28/10/2018,35-59,standard,b06,zz9 4tp,members.csv,2026-12-24 23:04:31
-m00543,09/01/2022,18-34,standard,b05,zz1 4bd,members.csv,2026-12-24 23:04:31
-m00544,11/07/2016,18-34,standard,b06,zz9 5hf,members.csv,2026-12-24 23:04:31
-m00545,23/04/2024,18-34,standard,b03,zz4 1yy,members.csv,2026-12-24 23:04:31
-m00546,20/02/2024,35-59,standard,b05,zz19tu,members.csv,2026-12-24 23:04:31
-m00547,24/02/2025,18-34,standard,b01,zz5 4nf,members.csv,2026-12-24 23:04:31
-m00548,03/09/2025,35-59,standard,b01,zz7 9tz,members.csv,2026-12-24 23:04:31
-m00549,24/03/2015,35-59,standard,b07,zz99sy,members.csv,2026-12-24 23:04:31
-m00550,23/09/2016,under 12,junior,b01,zz2 1ul,members.csv,2026-12-24 23:04:31
-m00551,08/11/2022,60+,concession,b07,zz7 8qz,members.csv,2026-12-24 23:04:31
-m00552,18/01/2018,35-59,standard,b03,zz3 1dj,members.csv,2026-12-24 23:04:31
-m00553,31/05/2015,60+,concession,b03,zz2 4hn,members.csv,2026-12-24 23:04:31
-m00554,21/04/2020,35-59,standard,b05,zz5 5gu,members.csv,2026-12-24 23:04:31
-m00555,31/10/2015,35-59,standard,b05,zz8 2nn,members.csv,2026-12-24 23:04:31
-m00556,01/06/2018,35-59,standard,b08,zz7 5gp,members.csv,2026-12-24 23:04:31
-m00557,04/04/2024,under 12,junior,b06,zz34bt,members.csv,2026-12-24 23:04:31
-m00558,02/02/2024,18-34,standard,b02,zz5 4yf,members.csv,2026-12-24 23:04:31
-m00559,02/11/2022,35-59,standard,b01,zz1 3nj,members.csv,2026-12-24 23:04:31
-m00560,25/02/2018,35-59,standard,b01,zz1 9pn,members.csv,2026-12-24 23:04:31
-m00561,09/02/2015,35-59,standard,b04,zz93sw,members.csv,2026-12-24 23:04:31
-m00562,08/07/2015,60+,concession,b01,zz6 1qj,members.csv,2026-12-24 23:04:31
-m00563,09/08/2017,60+,concession,b07,zz51bh,members.csv,2026-12-24 23:04:31
-m00564,15/07/2020,18-34,standard,b05,zz5 5ug,members.csv,2026-12-24 23:04:31
-m00565,30/04/2017,under 12,junior,b02,zz2 6zd,members.csv,2026-12-24 23:04:31
-m00566,29/06/2024,18-34,standard,b05,zz5 3fy,members.csv,2026-12-24 23:04:31
-m00567,21/12/2019,35-59,standard,b07,zz4 8xz,members.csv,2026-12-24 23:04:31
-m00568,12/11/2016,60+,concession,b02,zz55sw,members.csv,2026-12-24 23:04:31
-m00569,27/09/2015,under 12,junior,b04,zz7 4pn,members.csv,2026-12-24 23:04:31
-m00570,24/02/2018,12-17,junior,b03,zz85xj,members.csv,2026-12-24 23:04:31
-m00571,09/07/2018,under 12,junior,b06,zz2 3jq,members.csv,2026-12-24 23:04:31
-m00572,19/05/2021,60+,concession,b08,zz5 9xr,members.csv,2026-12-24 23:04:31
-m00573,18/04/2025,60+,concession,b06,zz5 8uf,members.csv,2026-12-24 23:04:31
-m00574,27/10/2022,60+,concession,b02,zz2 1ws,members.csv,2026-12-24 23:04:31
-m00575,11/12/2022,18-34,standard,b02,zz1 4wz,members.csv,2026-12-24 23:04:31
-m00576,23/04/2019,18-34,standard,b07,zz7 2fj,members.csv,2026-12-24 23:04:31
-m00577,20/05/2020,60+,standard,b07,zz1 6ge,members.csv,2026-12-24 23:04:31
-m00578,09/10/2015,60+,standard,b02,zz9 4yz,members.csv,2026-12-24 23:04:31
-m00579,25/03/2015,35-59,standard,b08,zz3 8bq,members.csv,2026-12-24 23:04:31
-m00580,18/01/2016,60+,concession,b05,zz2 1qy,members.csv,2026-12-24 23:04:31
-m00581,22/07/2022,12-17,junior,b05,zz5 1zu,members.csv,2026-12-24 23:04:31
-m00582,06/11/2023,12-17,junior,b08,zz1 4ff,members.csv,2026-12-24 23:04:31
-m00583,18/01/2023,under 12,junior,b06,zz2 6un,members.csv,2026-12-24 23:04:31
-m00584,27/02/2019,12-17,junior,b08,zz6 2ss,members.csv,2026-12-24 23:04:31
-m00585,19/11/2018,18-34,standard,b01,zz18gg,members.csv,2026-12-24 23:04:31
-m00586,12/07/2021,18-34,standard,b01,zz8 9aa,members.csv,2026-12-24 23:04:31
-m00587,08/02/2020,60+,standard,b07,zz35da,members.csv,2026-12-24 23:04:31
-m00588,16/04/2016,18-34,standard,b05,zz4 5bw,members.csv,2026-12-24 23:04:31
-m00589,18/10/2020,60+,concession,b06,zz1 3tf,members.csv,2026-12-24 23:04:31
-m00590,27/04/2023,35-59,standard,b06,zz17rq,members.csv,2026-12-24 23:04:31
-m00591,25/06/2015,under 12,junior,b02,zz34pf,members.csv,2026-12-24 23:04:31
-m00592,04/04/2019,60+,concession,b03,zz3 3nd,members.csv,2026-12-24 23:04:31
-m00593,25/09/2024,18-34,standard,b02,zz5 9gj,members.csv,2026-12-24 23:04:31
-m00594,09/01/2019,12-17,junior,b07,zz6 7wn,members.csv,2026-12-24 23:04:31
-m00595,27/06/2025,18-34,standard,b07,zz1 7xd,members.csv,2026-12-24 23:04:31
-m00596,18/08/2017,35-59,standard,b07,zz2 1xw,members.csv,2026-12-24 23:04:31
-m00597,25/07/2018,18-34,standard,b01,zz2 2wf,members.csv,2026-12-24 23:04:31
-m00598,30/10/2018,60+,standard,b04,zz4 3bj,members.csv,2026-12-24 23:04:31
-m00599,30/12/2017,under 12,junior,b01,zz11ld,members.csv,2026-12-24 23:04:31
-m00600,07/04/2016,12-17,junior,b07,zz6 4pz,members.csv,2026-12-24 23:04:31
-m00601,23/02/2019,35-59,standard,b03,zz3 9xg,members.csv,2026-12-24 23:04:31
-m00602,12/07/2016,35-59,standard,b06,zz1 7gy,members.csv,2026-12-24 23:04:31
-m00603,12/05/2023,60+,standard,b04,zz1 1zj,members.csv,2026-12-24 23:04:31
-m00604,15/03/2022,60+,concession,b08,zz1 2hg,members.csv,2026-12-24 23:04:31
-m00605,11/07/2025,60+,standard,b02,zz3 6us,members.csv,2026-12-24 23:04:31
-m00606,24/06/2024,35-59,standard,b01,zz6 9tr,members.csv,2026-12-24 23:04:31
-m00607,28/10/2020,18-34,standard,b05,zz2 3gy,members.csv,2026-12-24 23:04:31
-m00608,17/08/2017,under 12,junior,b05,zz3 4bl,members.csv,2026-12-24 23:04:31
-m00609,09/09/2018,18-34,standard,b01,zz21tt,members.csv,2026-12-24 23:04:31
-m00610,24/01/2017,35-59,standard,b07,zz8 4np,members.csv,2026-12-24 23:04:31
-m00611,30/09/2024,60+,standard,b03,zz2 9rh,members.csv,2026-12-24 23:04:31
-m00612,08/03/2025,under 12,junior,b07,zz3 4gy,members.csv,2026-12-24 23:04:31
-m00613,29/01/2024,60+,concession,b04,zz6 3xt,members.csv,2026-12-24 23:04:31
-m00614,09/11/2016,35-59,standard,b01,zz9 8jb,members.csv,2026-12-24 23:04:31
-m00615,09/04/2018,60+,standard,b05,zz8 9be,members.csv,2026-12-24 23:04:31
-m00616,15/09/2017,12-17,junior,b08,zz4 2zl,members.csv,2026-12-24 23:04:31
-m00617,23/03/2021,60+,standard,b03,zz4 4jb,members.csv,2026-12-24 23:04:31
-m00618,12/02/2025,60+,concession,b06,zz8 3es,members.csv,2026-12-24 23:04:31
-m00619,01/11/2020,35-59,standard,b07,zz6 7yw,members.csv,2026-12-24 23:04:31
-m00620,14/10/2023,18-34,standard,b07,zz9 3nl,members.csv,2026-12-24 23:04:31
-m00621,10/07/2022,under 12,junior,b01,zz3 1np,members.csv,2026-12-24 23:04:31
-m00622,17/11/2020,12-17,junior,b01,zz2 2ls,members.csv,2026-12-24 23:04:31
-m00623,14/09/2015,18-34,standard,b03,zz5 2rf,members.csv,2026-12-24 23:04:31
-m00624,09/01/2016,35-59,standard,b05,zz3 8jp,members.csv,2026-12-24 23:04:31
-m00625,18/02/2024,35-59,standard,b01,zz3 8qj,members.csv,2026-12-24 23:04:31
-m00626,18/07/2018,35-59,standard,b06,zz5 9tu,members.csv,2026-12-24 23:04:31
-m00627,24/04/2016,18-34,standard,b01,zz9 3ey,members.csv,2026-12-24 23:04:31
-m00628,17/08/2025,under 12,junior,b01,zz7 4yn,members.csv,2026-12-24 23:04:31
-m00629,29/10/2024,35-59,standard,b01,zz9 3fx,members.csv,2026-12-24 23:04:31
-m00630,07/01/2016,12-17,junior,b08,zz7 7tr,members.csv,2026-12-24 23:04:31
-m00631,31/08/2017,60+,concession,b07,zz4 7fb,members.csv,2026-12-24 23:04:31
-m00632,25/07/2017,35-59,standard,b03,zz9 1fj,members.csv,2026-12-24 23:04:31
-m00633,21/08/2016,under 12,junior,b03,zz6 7rn,members.csv,2026-12-24 23:04:31
-m00634,08/06/2019,60+,concession,b08,zz8 9es,members.csv,2026-12-24 23:04:31
-m00635,30/03/2022,12-17,junior,b06,zz1 9sl,members.csv,2026-12-24 23:04:31
-m00636,02/03/2018,18-34,standard,b04,zz9 3tz,members.csv,2026-12-24 23:04:31
-m00637,07/09/2015,35-59,standard,b06,zz7 2lr,members.csv,2026-12-24 23:04:31
-m00638,02/10/2024,60+,standard,b02,zz6 2fu,members.csv,2026-12-24 23:04:31
-m00639,03/09/2015,35-59,standard,b01,zz1 6gg,members.csv,2026-12-24 23:04:31
-m00640,12/07/2019,18-34,standard,b04,zz5 1xe,members.csv,2026-12-24 23:04:31
-m00641,14/10/2016,18-34,standard,b04,zz1 3bs,members.csv,2026-12-24 23:04:31
-m00642,12/10/2020,35-59,standard,b01,zz9 4gu,members.csv,2026-12-24 23:04:31
-m00643,24/03/2015,35-59,standard,b02,zz9 5qt,members.csv,2026-12-24 23:04:31
-m00644,08/05/2019,18-34,standard,b06,zz1 7ht,members.csv,2026-12-24 23:04:31
-m00645,27/06/2017,18-34,standard,b05,zz2 7xh,members.csv,2026-12-24 23:04:31
-m00646,08/05/2019,18-34,standard,b08,zz3 7eq,members.csv,2026-12-24 23:04:31
-m00647,26/06/2017,35-59,standard,b01,zz5 8na,members.csv,2026-12-24 23:04:31
-m00648,10/01/2016,35-59,standard,b01,zz6 5st,members.csv,2026-12-24 23:04:31
-m00649,21/10/2016,35-59,standard,b04,zz1 7yr,members.csv,2026-12-24 23:04:31
-m00650,23/04/2023,60+,concession,b02,zz6 5ah,members.csv,2026-12-24 23:04:31
-m00651,27/03/2018,under 12,junior,b01,zz4 6xx,members.csv,2026-12-24 23:04:31
-m00652,31/07/2025,12-17,junior,b04,zz42qu,members.csv,2026-12-24 23:04:31
-m00653,28/07/2019,12-17,junior,b01,zz1 2fg,members.csv,2026-12-24 23:04:31
-m00654,15/12/2016,18-34,standard,b04,zz9 6nn,members.csv,2026-12-24 23:04:31
-m00655,22/02/2016,18-34,standard,b03,zz8 3lu,members.csv,2026-12-24 23:04:31
-m00656,07/02/2018,18-34,standard,b02,zz9 4he,members.csv,2026-12-24 23:04:31
-m00657,03/12/2016,60+,standard,b01,zz5 7bj,members.csv,2026-12-24 23:04:31
-m00658,27/05/2020,18-34,standard,b01,zz3 1fn,members.csv,2026-12-24 23:04:31
-m00659,03/12/2016,under 12,junior,b08,zz4 9qq,members.csv,2026-12-24 23:04:31
-m00660,03/03/2017,12-17,junior,b02,zz5 3yu,members.csv,2026-12-24 23:04:31
-m00661,21/10/2022,35-59,standard,b06,zz5 6ju,members.csv,2026-12-24 23:04:31
-m00662,29/11/2021,12-17,junior,b06,zz2 4ab,members.csv,2026-12-24 23:04:31
-m00663,22/08/2025,under 12,junior,b04,zz3 8bd,members.csv,2026-12-24 23:04:31
-m00664,03/01/2018,35-59,standard,b01,zz8 7xf,members.csv,2026-12-24 23:04:31
-m00665,05/04/2024,35-59,standard,b08,zz8 8ta,members.csv,2026-12-24 23:04:31
-m00666,17/08/2020,18-34,standard,b06,zz6 2wr,members.csv,2026-12-24 23:04:31
-m00667,30/03/2020,under 12,junior,b03,zz5 1ya,members.csv,2026-12-24 23:04:31
-m00668,16/09/2019,35-59,standard,b01,zz2 1lp,members.csv,2026-12-24 23:04:31
-m00669,23/02/2017,60+,standard,b01,zz7 2sa,members.csv,2026-12-24 23:04:31
-m00670,26/02/2022,12-17,junior,b06,zz2 7tx,members.csv,2026-12-24 23:04:31
-m00671,09/11/2021,18-34,standard,b02,zz7 8hp,members.csv,2026-12-24 23:04:31
-m00672,04/11/2020,35-59,standard,b02,zz2 6dh,members.csv,2026-12-24 23:04:31
-m00673,24/12/2023,60+,standard,b01,zz9 8yb,members.csv,2026-12-24 23:04:31
-m00674,18/01/2017,35-59,standard,b07,zz12ql,members.csv,2026-12-24 23:04:31
-m00675,28/05/2020,35-59,standard,b05,zz5 2aj,members.csv,2026-12-24 23:04:31
-m00676,12/06/2021,35-59,standard,b08,zz6 2jp,members.csv,2026-12-24 23:04:31
-m00677,31/03/2021,18-34,standard,b05,zz1 3ef,members.csv,2026-12-24 23:04:31
-m00678,02/04/2015,35-59,standard,b01,zz3 3jf,members.csv,2026-12-24 23:04:31
-m00679,13/10/2015,18-34,standard,b08,zz4 9jg,members.csv,2026-12-24 23:04:31
-m00680,28/07/2024,18-34,standard,b01,zz3 7qq,members.csv,2026-12-24 23:04:31
-m00681,13/02/2023,35-59,standard,b05,zz8 4ra,members.csv,2026-12-24 23:04:31
-m00682,18/11/2021,18-34,standard,b01,zz3 2ga,members.csv,2026-12-24 23:04:31
-m00683,01/08/2018,60+,standard,b01,,members.csv,2026-12-24 23:04:31
-m00684,01/12/2022,35-59,standard,b08,zz3 6ax,members.csv,2026-12-24 23:04:31
-m00685,27/04/2018,12-17,junior,b04,zz5 4fn,members.csv,2026-12-24 23:04:31
-m00686,19/04/2023,60+,concession,b03,zz6 2ld,members.csv,2026-12-24 23:04:31
-m00687,18/09/2015,60+,concession,b04,zz4 5sj,members.csv,2026-12-24 23:04:31
-m00688,09/01/2016,35-59,standard,b01,zz5 9eb,members.csv,2026-12-24 23:04:31
-m00689,05/03/2025,12-17,junior,b03,zz5 1jj,members.csv,2026-12-24 23:04:31
-m00690,20/07/2022,60+,standard,b07,zz1 5qb,members.csv,2026-12-24 23:04:31
-m00691,16/08/2017,under 12,junior,b03,zz5 5ud,members.csv,2026-12-24 23:04:31
-m00692,10/02/2023,60+,concession,b07,zz8 5lx,members.csv,2026-12-24 23:04:31
-m00693,16/10/2021,60+,standard,b08,,members.csv,2026-12-24 23:04:31
-m00694,27/10/2018,18-34,standard,b08,zz1 6bj,members.csv,2026-12-24 23:04:31
-m00695,04/01/2019,under 12,junior,b01,zz6 4pu,members.csv,2026-12-24 23:04:31
-m00696,08/06/2017,12-17,junior,b01,zz4 5st,members.csv,2026-12-24 23:04:31
-m00697,19/11/2022,18-34,standard,b07,zz3 2yq,members.csv,2026-12-24 23:04:31
-m00698,22/12/2019,under 12,junior,b02,zz4 6fy,members.csv,2026-12-24 23:04:31
-m00699,28/04/2025,60+,concession,b02,zz1 3as,members.csv,2026-12-24 23:04:31
-m00700,06/11/2024,under 12,junior,b02,zz7 2un,members.csv,2026-12-24 23:04:31
-m00701,16/05/2019,35-59,standard,b02,zz2 4ba,members.csv,2026-12-24 23:04:31
-m00702,18/12/2024,18-34,standard,b01,zz6 3sq,members.csv,2026-12-24 23:04:31
-m00703,19/02/2023,under 12,junior,b05,zz9 1tb,members.csv,2026-12-24 23:04:31
-m00704,07/04/2024,35-59,standard,b01,zz2 5wb,members.csv,2026-12-24 23:04:31
-m00705,13/10/2023,35-59,standard,b02,zz6 5wb,members.csv,2026-12-24 23:04:31
-m00706,08/06/2016,60+,concession,b03,zz3 8ba,members.csv,2026-12-24 23:04:31
-m00707,11/05/2018,60+,standard,b07,zz3 7tj,members.csv,2026-12-24 23:04:31
-m00708,07/08/2024,18-34,standard,b05,zz2 4nt,members.csv,2026-12-24 23:04:31
-m00709,22/10/2022,60+,concession,b01,zz8 8wq,members.csv,2026-12-24 23:04:31
-m00710,02/12/2023,35-59,standard,b06,zz8 9jy,members.csv,2026-12-24 23:04:31
-m00711,15/09/2021,12-17,junior,b02,zz8 4bn,members.csv,2026-12-24 23:04:31
-m00712,18/07/2015,under 12,junior,b03,zz2 4gu,members.csv,2026-12-24 23:04:31
-m00713,21/04/2016,60+,concession,b05,zz3 5un,members.csv,2026-12-24 23:04:31
-m00714,12/09/2018,18-34,standard,b03,zz37pt,members.csv,2026-12-24 23:04:31
-m00715,15/07/2020,60+,standard,b01,zz93xj,members.csv,2026-12-24 23:04:31
-m00716,05/02/2021,35-59,standard,b01,zz8 6by,members.csv,2026-12-24 23:04:31
-m00717,02/03/2025,18-34,standard,b01,zz2 8fy,members.csv,2026-12-24 23:04:31
-m00718,10/11/2018,35-59,standard,b05,zz1 5jl,members.csv,2026-12-24 23:04:31
-m00719,06/01/2016,under 12,junior,b01,zz2 9rj,members.csv,2026-12-24 23:04:31
-m00720,19/07/2019,18-34,standard,b08,zz7 3qy,members.csv,2026-12-24 23:04:31
-m00721,26/04/2024,35-59,standard,b01,zz1 3fx,members.csv,2026-12-24 23:04:31
-m00722,01/10/2023,18-34,standard,b03,zz5 2rz,members.csv,2026-12-24 23:04:31
-m00723,10/01/2017,18-34,standard,b03,zz85wf,members.csv,2026-12-24 23:04:31
-m00724,07/06/2021,under 12,junior,b02,zz6 9zq,members.csv,2026-12-24 23:04:31
-m00725,26/12/2016,35-59,standard,b07,zz9 6xx,members.csv,2026-12-24 23:04:31
-m00726,23/02/2019,under 12,junior,b05,zz5 9zn,members.csv,2026-12-24 23:04:31
-m00727,11/05/2023,60+,concession,b05,zz8 4jt,members.csv,2026-12-24 23:04:31
-m00728,22/02/2019,35-59,standard,b02,zz8 7fn,members.csv,2026-12-24 23:04:31
-m00729,13/10/2017,60+,concession,b02,zz3 1ty,members.csv,2026-12-24 23:04:31
-m00730,22/05/2021,18-34,standard,b03,zz1 8gj,members.csv,2026-12-24 23:04:31
-m00731,26/08/2024,60+,concession,b05,zz3 7wt,members.csv,2026-12-24 23:04:31
-m00732,15/10/2016,35-59,standard,b02,zz5 5te,members.csv,2026-12-24 23:04:31
-m00733,10/01/2023,35-59,standard,b05,,members.csv,2026-12-24 23:04:31
-m00734,27/04/2021,18-34,standard,b07,zz1 2se,members.csv,2026-12-24 23:04:31
-m00735,06/03/2016,18-34,standard,b01,zz11tt,members.csv,2026-12-24 23:04:31
-m00736,23/11/2017,35-59,standard,b03,zz8 9pw,members.csv,2026-12-24 23:04:31
-m00737,02/11/2024,18-34,standard,b02,zz6 2nd,members.csv,2026-12-24 23:04:31
-m00738,23/05/2016,60+,concession,b05,zz2 8nl,members.csv,2026-12-24 23:04:31
-m00739,17/02/2018,18-34,standard,b02,zz2 2lq,members.csv,2026-12-24 23:04:31
-m00740,07/05/2018,18-34,standard,b01,zz26wy,members.csv,2026-12-24 23:04:31
-m00741,10/08/2024,35-59,standard,b03,zz9 1dw,members.csv,2026-12-24 23:04:31
-m00742,07/06/2017,60+,standard,b01,zz8 4bq,members.csv,2026-12-24 23:04:31
-m00743,17/05/2022,35-59,standard,b06,zz65bz,members.csv,2026-12-24 23:04:31
-m00744,10/04/2019,60+,concession,b06,zz35ax,members.csv,2026-12-24 23:04:31
-m00745,07/12/2017,35-59,standard,b01,zz5 9fh,members.csv,2026-12-24 23:04:31
-m00746,06/04/2020,35-59,standard,b01,zz4 3fu,members.csv,2026-12-24 23:04:31
-m00747,21/10/2020,18-34,standard,b03,zz63yd,members.csv,2026-12-24 23:04:31
-m00748,31/05/2020,18-34,standard,b03,zz3 1jj,members.csv,2026-12-24 23:04:31
-m00749,01/10/2017,under 12,junior,b02,zz5 2hp,members.csv,2026-12-24 23:04:31
-m00750,13/09/2018,60+,standard,b03,zz3 6wa,members.csv,2026-12-24 23:04:31
-m00751,14/12/2019,18-34,standard,b03,zz14sa,members.csv,2026-12-24 23:04:31
-m00752,03/05/2022,under 12,junior,b01,zz2 4td,members.csv,2026-12-24 23:04:31
-m00753,18/09/2018,under 12,junior,b05,zz4 1td,members.csv,2026-12-24 23:04:31
-m00754,16/06/2017,under 12,junior,b04,zz4 4se,members.csv,2026-12-24 23:04:31
-m00755,16/03/2023,12-17,junior,b07,zz6 1px,members.csv,2026-12-24 23:04:31
-m00756,26/06/2016,60+,standard,b01,zz7 3db,members.csv,2026-12-24 23:04:31
-m00757,01/03/2019,60+,standard,b01,zz69qe,members.csv,2026-12-24 23:04:31
-m00758,23/04/2025,under 12,junior,b08,zz1 5jl,members.csv,2026-12-24 23:04:31
-m00759,19/09/2023,under 12,junior,b01,zz3 6fz,members.csv,2026-12-24 23:04:31
-m00760,02/11/2020,35-59,standard,b03,zz2 1hh,members.csv,2026-12-24 23:04:31
-m00761,27/06/2021,18-34,standard,b06,zz6 7xw,members.csv,2026-12-24 23:04:31
-m00762,09/11/2017,18-34,standard,b04,zz2 6ez,members.csv,2026-12-24 23:04:31
-m00763,16/02/2023,18-34,standard,b01,zz3 5gp,members.csv,2026-12-24 23:04:31
-m00764,11/10/2024,35-59,standard,b01,zz5 9pw,members.csv,2026-12-24 23:04:31
-m00765,25/01/2022,under 12,junior,b07,zz9 9ux,members.csv,2026-12-24 23:04:31
-m00766,22/02/2019,60+,standard,b01,zz5 2se,members.csv,2026-12-24 23:04:31
-m00767,08/04/2015,35-59,standard,b04,zz89yu,members.csv,2026-12-24 23:04:31
-m00768,12/09/2019,18-34,standard,b05,zz4 6fn,members.csv,2026-12-24 23:04:31
-m00769,28/04/2021,12-17,junior,b03,zz3 4ft,members.csv,2026-12-24 23:04:31
-m00770,26/07/2015,18-34,standard,b05,zz1 5ub,members.csv,2026-12-24 23:04:31
-m00771,06/05/2017,60+,concession,b01,zz61wn,members.csv,2026-12-24 23:04:31
-m00772,28/09/2023,60+,standard,b05,zz9 2py,members.csv,2026-12-24 23:04:31
-m00773,10/10/2025,under 12,junior,b03,zz5 7wz,members.csv,2026-12-24 23:04:31
-m00774,19/07/2019,35-59,standard,b01,zz8 7gl,members.csv,2026-12-24 23:04:31
-m00775,14/03/2019,35-59,standard,b05,zz1 2eg,members.csv,2026-12-24 23:04:31
-m00776,11/08/2021,35-59,standard,b03,zz8 8nt,members.csv,2026-12-24 23:04:31
-m00777,20/01/2023,60+,concession,b03,zz6 4xq,members.csv,2026-12-24 23:04:31
-m00778,16/11/2023,12-17,junior,b07,zz2 8hp,members.csv,2026-12-24 23:04:31
-m00779,04/05/2021,under 12,junior,b06,zz96tn,members.csv,2026-12-24 23:04:31
-m00780,19/05/2021,35-59,standard,b02,zz8 7wl,members.csv,2026-12-24 23:04:31
-m00781,16/01/2025,18-34,standard,b05,zz9 7jz,members.csv,2026-12-24 23:04:31
-m00782,13/10/2018,18-34,standard,b01,zz8 7ry,members.csv,2026-12-24 23:04:31
-m00783,03/02/2015,18-34,standard,b07,zz6 6dw,members.csv,2026-12-24 23:04:31
-m00784,06/01/2021,35-59,standard,b01,zz2 6hg,members.csv,2026-12-24 23:04:31
-m00785,03/02/2021,12-17,junior,b06,zz3 9gh,members.csv,2026-12-24 23:04:31
-m00786,18/01/2024,18-34,standard,b01,zz4 4da,members.csv,2026-12-24 23:04:31
-m00787,04/05/2021,60+,standard,b03,zz3 9gh,members.csv,2026-12-24 23:04:31
-m00788,14/12/2019,35-59,standard,b01,zz9 6pl,members.csv,2026-12-24 23:04:31
-m00789,16/08/2019,18-34,standard,b01,zz9 9rx,members.csv,2026-12-24 23:04:31
-m00790,18/01/2015,under 12,junior,b02,zz3 8bs,members.csv,2026-12-24 23:04:31
-m00791,07/05/2015,35-59,standard,b06,zz9 8zw,members.csv,2026-12-24 23:04:31
-m00792,18/02/2018,12-17,junior,b07,zz2 3fj,members.csv,2026-12-24 23:04:31
-m00793,13/05/2023,35-59,standard,b05,zz6 1tl,members.csv,2026-12-24 23:04:31
-m00794,10/03/2021,under 12,junior,b01,zz8 6lf,members.csv,2026-12-24 23:04:31
-m00795,19/06/2020,35-59,standard,b05,zz7 9ew,members.csv,2026-12-24 23:04:31
-m00796,30/03/2020,35-59,standard,b01,zz3 5uw,members.csv,2026-12-24 23:04:31
-m00797,20/09/2022,under 12,junior,b08,zz28wr,members.csv,2026-12-24 23:04:31
-m00798,20/05/2024,60+,concession,b08,zz4 5tx,members.csv,2026-12-24 23:04:31
-m00799,21/03/2025,60+,concession,b08,zz6 5zs,members.csv,2026-12-24 23:04:31
-m00800,10/04/2021,60+,concession,b03,zz7 4el,members.csv,2026-12-24 23:04:31
+m00001,08/10/2017,under 12,junior,b07,zz5 1qa,members.csv,2026-12-24 23:10:00
+m00002,28/08/2022,18-34,standard,b05,zz6 8hd,members.csv,2026-12-24 23:10:00
+m00003,08/12/2024,60+,concession,b01,zz3 1tq,members.csv,2026-12-24 23:10:00
+m00004,02/08/2024,12-17,junior,b03,zz2 9gs,members.csv,2026-12-24 23:10:00
+m00005,18/09/2024,12-17,junior,b01,zz3 6db,members.csv,2026-12-24 23:10:00
+m00006,06/09/2020,60+,concession,b02,zz2 1pe,members.csv,2026-12-24 23:10:00
+m00007,24/07/2019,18-34,standard,b03,zz3 5gg,members.csv,2026-12-24 23:10:00
+m00008,28/06/2020,18-34,standard,b05,zz8 3ta,members.csv,2026-12-24 23:10:00
+m00009,26/11/2022,35-59,standard,b05,zz1 5gn,members.csv,2026-12-24 23:10:00
+m00010,26/04/2017,12-17,junior,b05,zz84gf,members.csv,2026-12-24 23:10:00
+m00011,07/03/2019,35-59,standard,b01,zz1 1fq,members.csv,2026-12-24 23:10:00
+m00012,31/10/2016,60+,standard,b07,zz9 5er,members.csv,2026-12-24 23:10:00
+m00013,30/08/2025,18-34,standard,b05,zz7 7lj,members.csv,2026-12-24 23:10:00
+m00014,23/10/2022,35-59,standard,b03,zz4 4ra,members.csv,2026-12-24 23:10:00
+m00015,21/05/2024,under 12,junior,b03,zz78zr,members.csv,2026-12-24 23:10:00
+m00016,06/07/2020,35-59,standard,b01,zz7 7ea,members.csv,2026-12-24 23:10:00
+m00017,13/07/2025,60+,standard,b03,zz7 3pt,members.csv,2026-12-24 23:10:00
+m00018,13/04/2021,18-34,standard,b07,zz2 4qj,members.csv,2026-12-24 23:10:00
+m00019,16/02/2024,60+,standard,b06,zz2 1nj,members.csv,2026-12-24 23:10:00
+m00020,19/01/2023,35-59,standard,b07,zz7 7yl,members.csv,2026-12-24 23:10:00
+m00021,07/09/2017,35-59,standard,b03,zz3 8td,members.csv,2026-12-24 23:10:00
+m00022,12/01/2017,60+,standard,b06,zz7 7ne,members.csv,2026-12-24 23:10:00
+m00023,14/02/2019,12-17,junior,b03,zz3 5hg,members.csv,2026-12-24 23:10:00
+m00024,31/07/2023,35-59,standard,b02,zz9 7wh,members.csv,2026-12-24 23:10:00
+m00025,18/06/2017,60+,concession,b01,zz9 8qq,members.csv,2026-12-24 23:10:00
+m00026,21/12/2015,12-17,junior,b05,zz7 4bz,members.csv,2026-12-24 23:10:00
+m00027,27/07/2025,12-17,junior,b02,zz6 7nr,members.csv,2026-12-24 23:10:00
+m00028,22/07/2025,12-17,junior,b06,zz5 4hy,members.csv,2026-12-24 23:10:00
+m00029,05/12/2020,35-59,standard,b01,zz8 6qa,members.csv,2026-12-24 23:10:00
+m00030,24/10/2015,60+,concession,b05,zz4 6lf,members.csv,2026-12-24 23:10:00
+m00031,18/04/2025,18-34,standard,b02,,members.csv,2026-12-24 23:10:00
+m00032,18/06/2018,35-59,standard,b05,zz5 8et,members.csv,2026-12-24 23:10:00
+m00033,03/06/2020,60+,standard,b03,zz3 6gn,members.csv,2026-12-24 23:10:00
+m00034,17/12/2020,35-59,standard,b05,zz2 5np,members.csv,2026-12-24 23:10:00
+m00035,07/03/2015,35-59,standard,b07,zz3 7ts,members.csv,2026-12-24 23:10:00
+m00036,17/07/2025,under 12,junior,b01,zz5 3sn,members.csv,2026-12-24 23:10:00
+m00037,20/05/2016,35-59,standard,b03,zz1 7dt,members.csv,2026-12-24 23:10:00
+m00038,19/11/2022,18-34,standard,b01,zz2 3nb,members.csv,2026-12-24 23:10:00
+m00039,04/12/2019,35-59,standard,b01,zz4 9ax,members.csv,2026-12-24 23:10:00
+m00040,09/04/2022,12-17,junior,b06,zz6 7rq,members.csv,2026-12-24 23:10:00
+m00041,03/12/2023,18-34,standard,b06,zz5 5yp,members.csv,2026-12-24 23:10:00
+m00042,18/06/2024,under 12,junior,b06,zz8 7wr,members.csv,2026-12-24 23:10:00
+m00043,05/09/2019,12-17,junior,b06,zz1 6rz,members.csv,2026-12-24 23:10:00
+m00044,18/04/2023,18-34,standard,b03,zz6 6sz,members.csv,2026-12-24 23:10:00
+m00045,02/09/2016,35-59,standard,b01,zz2 1zd,members.csv,2026-12-24 23:10:00
+m00046,30/08/2022,35-59,standard,b05,zz8 3yr,members.csv,2026-12-24 23:10:00
+m00047,07/04/2021,under 12,junior,b02,zz9 8tb,members.csv,2026-12-24 23:10:00
+m00048,04/09/2019,60+,standard,b01,zz7 6ye,members.csv,2026-12-24 23:10:00
+m00049,18/04/2016,12-17,junior,b05,zz1 7ng,members.csv,2026-12-24 23:10:00
+m00050,11/04/2020,35-59,standard,b08,zz1 6qp,members.csv,2026-12-24 23:10:00
+m00051,13/09/2017,18-34,standard,b03,zz9 9ld,members.csv,2026-12-24 23:10:00
+m00052,14/09/2023,60+,concession,b08,zz9 6pb,members.csv,2026-12-24 23:10:00
+m00053,22/05/2017,60+,standard,b08,zz5 7bl,members.csv,2026-12-24 23:10:00
+m00054,01/07/2015,35-59,standard,b05,zz8 2rl,members.csv,2026-12-24 23:10:00
+m00055,25/10/2017,under 12,junior,b03,zz2 1es,members.csv,2026-12-24 23:10:00
+m00056,31/07/2025,35-59,standard,b06,zz8 8dz,members.csv,2026-12-24 23:10:00
+m00057,14/08/2020,35-59,standard,b07,zz1 8du,members.csv,2026-12-24 23:10:00
+m00058,08/10/2018,60+,concession,b03,zz9 9zz,members.csv,2026-12-24 23:10:00
+m00059,09/04/2015,18-34,standard,b02,zz5 3ne,members.csv,2026-12-24 23:10:00
+m00060,18/05/2025,12-17,junior,b05,zz6 7rb,members.csv,2026-12-24 23:10:00
+m00061,10/04/2022,60+,standard,b02,zz4 8bt,members.csv,2026-12-24 23:10:00
+m00062,11/01/2021,60+,standard,b08,zz3 6sr,members.csv,2026-12-24 23:10:00
+m00063,15/02/2019,under 12,junior,b05,zz4 8yd,members.csv,2026-12-24 23:10:00
+m00064,29/05/2016,18-34,standard,b02,zz4 5hz,members.csv,2026-12-24 23:10:00
+m00065,14/12/2022,35-59,standard,b02,zz6 3hq,members.csv,2026-12-24 23:10:00
+m00066,22/11/2022,35-59,standard,b01,zz6 4ww,members.csv,2026-12-24 23:10:00
+m00067,31/08/2022,12-17,junior,b05,zz7 2jg,members.csv,2026-12-24 23:10:00
+m00068,25/11/2018,18-34,standard,b04,zz1 1ew,members.csv,2026-12-24 23:10:00
+m00069,30/08/2025,18-34,standard,b03,zz4 8hx,members.csv,2026-12-24 23:10:00
+m00070,23/05/2022,18-34,standard,b08,zz9 6au,members.csv,2026-12-24 23:10:00
+m00071,07/09/2022,60+,concession,b07,zz6 6ed,members.csv,2026-12-24 23:10:00
+m00072,28/03/2024,under 12,junior,b04,zz1 1ja,members.csv,2026-12-24 23:10:00
+m00073,19/02/2021,60+,standard,b07,zz6 6xe,members.csv,2026-12-24 23:10:00
+m00074,01/03/2018,60+,standard,b01,zz8 9jn,members.csv,2026-12-24 23:10:00
+m00075,26/01/2015,35-59,standard,b05,zz88pn,members.csv,2026-12-24 23:10:00
+m00076,06/04/2024,18-34,standard,b04,zz5 4uw,members.csv,2026-12-24 23:10:00
+m00077,08/04/2021,35-59,standard,b02,zz9 9sf,members.csv,2026-12-24 23:10:00
+m00078,15/06/2017,60+,concession,b03,zz5 9qh,members.csv,2026-12-24 23:10:00
+m00079,23/04/2023,35-59,standard,b08,,members.csv,2026-12-24 23:10:00
+m00080,09/11/2015,35-59,standard,b07,,members.csv,2026-12-24 23:10:00
+m00081,28/09/2016,18-34,standard,b02,zz2 4gl,members.csv,2026-12-24 23:10:00
+m00082,26/05/2018,60+,standard,b02,zz2 9tr,members.csv,2026-12-24 23:10:00
+m00083,20/01/2024,60+,concession,b07,zz5 1yd,members.csv,2026-12-24 23:10:00
+m00084,20/01/2024,60+,standard,b01,zz5 5sz,members.csv,2026-12-24 23:10:00
+m00085,23/09/2023,18-34,standard,b05,zz28yl,members.csv,2026-12-24 23:10:00
+m00086,09/03/2015,60+,concession,b06,zz6 3pw,members.csv,2026-12-24 23:10:00
+m00087,29/12/2016,35-59,standard,b01,zz4 4xl,members.csv,2026-12-24 23:10:00
+m00088,17/06/2025,18-34,standard,b05,zz2 1uz,members.csv,2026-12-24 23:10:00
+m00089,17/06/2022,18-34,standard,b04,zz93fe,members.csv,2026-12-24 23:10:00
+m00090,31/03/2015,18-34,standard,b07,zz3 3de,members.csv,2026-12-24 23:10:00
+m00091,02/02/2017,60+,concession,b03,zz1 8qy,members.csv,2026-12-24 23:10:00
+m00092,03/03/2019,35-59,standard,b01,zz5 7uq,members.csv,2026-12-24 23:10:00
+m00093,01/08/2019,35-59,standard,b06,zz8 5fx,members.csv,2026-12-24 23:10:00
+m00094,08/10/2021,under 12,junior,b02,zz7 6rn,members.csv,2026-12-24 23:10:00
+m00095,11/03/2021,60+,concession,b02,zz3 1ht,members.csv,2026-12-24 23:10:00
+m00096,17/10/2024,35-59,standard,b01,zz8 9ur,members.csv,2026-12-24 23:10:00
+m00097,20/06/2016,35-59,standard,b07,zz8 4dq,members.csv,2026-12-24 23:10:00
+m00098,24/10/2022,under 12,junior,b03,zz7 4dr,members.csv,2026-12-24 23:10:00
+m00099,26/01/2024,35-59,standard,b06,,members.csv,2026-12-24 23:10:00
+m00100,01/04/2024,18-34,standard,b08,zz6 7af,members.csv,2026-12-24 23:10:00
+m00101,10/03/2025,18-34,standard,b05,zz32zg,members.csv,2026-12-24 23:10:00
+m00102,03/08/2022,35-59,standard,b01,zz2 8sb,members.csv,2026-12-24 23:10:00
+m00103,12/05/2016,60+,concession,b03,zz94sr,members.csv,2026-12-24 23:10:00
+m00104,07/01/2022,60+,concession,b06,zz4 5bb,members.csv,2026-12-24 23:10:00
+m00105,13/11/2024,60+,concession,b02,zz3 6wb,members.csv,2026-12-24 23:10:00
+m00106,08/06/2016,35-59,standard,b06,zz1 2sp,members.csv,2026-12-24 23:10:00
+m00107,18/09/2021,60+,standard,b02,zz2 3jx,members.csv,2026-12-24 23:10:00
+m00108,27/01/2025,18-34,standard,b02,zz2 9aq,members.csv,2026-12-24 23:10:00
+m00109,02/05/2022,35-59,standard,b08,zz21xy,members.csv,2026-12-24 23:10:00
+m00110,30/12/2017,12-17,junior,b03,zz1 3fg,members.csv,2026-12-24 23:10:00
+m00111,14/02/2015,18-34,standard,b05,zz23yu,members.csv,2026-12-24 23:10:00
+m00112,05/08/2019,35-59,standard,b08,zz2 2xq,members.csv,2026-12-24 23:10:00
+m00113,28/04/2018,18-34,standard,b05,zz4 2zx,members.csv,2026-12-24 23:10:00
+m00114,20/12/2023,18-34,standard,b08,zz2 8yj,members.csv,2026-12-24 23:10:00
+m00115,16/07/2015,60+,concession,b06,zz8 9pb,members.csv,2026-12-24 23:10:00
+m00116,25/11/2017,35-59,standard,b06,zz91ah,members.csv,2026-12-24 23:10:00
+m00117,09/12/2023,under 12,junior,b07,zz53fw,members.csv,2026-12-24 23:10:00
+m00118,11/02/2023,12-17,junior,b05,zz6 8jf,members.csv,2026-12-24 23:10:00
+m00119,17/01/2015,35-59,standard,b01,zz6 4tq,members.csv,2026-12-24 23:10:00
+m00120,17/02/2015,under 12,junior,b02,zz6 5ee,members.csv,2026-12-24 23:10:00
+m00121,22/02/2025,under 12,junior,b02,zz7 4wf,members.csv,2026-12-24 23:10:00
+m00122,25/01/2017,18-34,standard,b03,zz9 9st,members.csv,2026-12-24 23:10:00
+m00123,27/06/2025,18-34,standard,b03,zz1 8pu,members.csv,2026-12-24 23:10:00
+m00124,13/04/2019,35-59,standard,b02,zz6 2ta,members.csv,2026-12-24 23:10:00
+m00125,19/09/2022,18-34,standard,b08,zz3 2wh,members.csv,2026-12-24 23:10:00
+m00126,07/09/2017,35-59,standard,b08,zz3 9pl,members.csv,2026-12-24 23:10:00
+m00127,19/11/2021,60+,concession,b06,zz4 5jr,members.csv,2026-12-24 23:10:00
+m00128,28/01/2016,35-59,standard,b02,,members.csv,2026-12-24 23:10:00
+m00129,29/01/2023,18-34,standard,b02,zz4 2df,members.csv,2026-12-24 23:10:00
+m00130,17/06/2017,35-59,standard,b06,zz3 5px,members.csv,2026-12-24 23:10:00
+m00131,18/05/2017,12-17,junior,b05,zz9 4wy,members.csv,2026-12-24 23:10:00
+m00132,15/11/2016,under 12,junior,b03,zz3 2us,members.csv,2026-12-24 23:10:00
+m00133,26/09/2022,12-17,junior,b05,zz5 8xx,members.csv,2026-12-24 23:10:00
+m00134,03/06/2019,12-17,junior,b01,zz9 7wb,members.csv,2026-12-24 23:10:00
+m00135,23/09/2017,35-59,standard,b01,zz3 4ur,members.csv,2026-12-24 23:10:00
+m00136,04/09/2020,35-59,standard,b05,zz2 9yq,members.csv,2026-12-24 23:10:00
+m00137,31/10/2016,35-59,standard,b07,zz3 5bq,members.csv,2026-12-24 23:10:00
+m00138,11/11/2021,35-59,standard,b01,zz6 8jh,members.csv,2026-12-24 23:10:00
+m00139,13/05/2020,35-59,standard,b03,zz3 8fh,members.csv,2026-12-24 23:10:00
+m00140,03/05/2020,35-59,standard,b02,zz61pu,members.csv,2026-12-24 23:10:00
+m00141,14/07/2022,12-17,junior,b02,zz6 2aa,members.csv,2026-12-24 23:10:00
+m00142,25/04/2022,60+,standard,b03,zz1 6ql,members.csv,2026-12-24 23:10:00
+m00143,18/11/2016,35-59,standard,b03,zz3 5zh,members.csv,2026-12-24 23:10:00
+m00144,17/03/2025,under 12,junior,b07,zz4 2jj,members.csv,2026-12-24 23:10:00
+m00145,02/07/2020,under 12,junior,b01,zz6 5et,members.csv,2026-12-24 23:10:00
+m00146,28/10/2024,35-59,standard,b06,zz7 5ag,members.csv,2026-12-24 23:10:00
+m00147,08/04/2025,under 12,junior,b03,zz1 7ft,members.csv,2026-12-24 23:10:00
+m00148,19/01/2016,60+,concession,b08,zz1 7ss,members.csv,2026-12-24 23:10:00
+m00149,30/09/2021,35-59,standard,b02,,members.csv,2026-12-24 23:10:00
+m00150,09/02/2015,60+,concession,b07,zz43xf,members.csv,2026-12-24 23:10:00
+m00151,24/12/2024,18-34,standard,b06,zz1 4tf,members.csv,2026-12-24 23:10:00
+m00152,03/08/2015,35-59,standard,b03,,members.csv,2026-12-24 23:10:00
+m00153,22/06/2021,35-59,standard,b04,zz8 1yw,members.csv,2026-12-24 23:10:00
+m00154,03/10/2018,18-34,standard,b02,zz8 2fq,members.csv,2026-12-24 23:10:00
+m00155,31/03/2022,35-59,standard,b03,zz1 2ly,members.csv,2026-12-24 23:10:00
+m00156,20/02/2024,under 12,junior,b06,zz4 6dy,members.csv,2026-12-24 23:10:00
+m00157,23/10/2022,35-59,standard,b06,zz4 6qg,members.csv,2026-12-24 23:10:00
+m00158,26/12/2019,12-17,junior,b02,zz9 7rj,members.csv,2026-12-24 23:10:00
+m00159,15/09/2015,under 12,junior,b01,zz5 5rz,members.csv,2026-12-24 23:10:00
+m00160,15/06/2019,60+,standard,b06,zz9 3tx,members.csv,2026-12-24 23:10:00
+m00161,23/12/2019,60+,concession,b06,zz3 7uj,members.csv,2026-12-24 23:10:00
+m00162,08/04/2018,18-34,standard,b04,zz3 8dx,members.csv,2026-12-24 23:10:00
+m00163,23/03/2016,18-34,standard,b01,zz7 2ng,members.csv,2026-12-24 23:10:00
+m00164,08/10/2025,35-59,standard,b01,zz9 7bb,members.csv,2026-12-24 23:10:00
+m00165,10/04/2021,35-59,standard,b07,zz7 1nb,members.csv,2026-12-24 23:10:00
+m00166,08/01/2020,35-59,standard,b04,zz7 4bn,members.csv,2026-12-24 23:10:00
+m00167,20/06/2023,60+,concession,b05,zz2 6hp,members.csv,2026-12-24 23:10:00
+m00168,03/02/2018,12-17,junior,b03,zz4 5hj,members.csv,2026-12-24 23:10:00
+m00169,19/06/2021,12-17,junior,b07,zz5 5wu,members.csv,2026-12-24 23:10:00
+m00170,26/12/2015,18-34,standard,b05,zz3 1xq,members.csv,2026-12-24 23:10:00
+m00171,18/02/2017,12-17,junior,b08,zz6 3fq,members.csv,2026-12-24 23:10:00
+m00172,27/07/2023,35-59,standard,b01,zz6 2ub,members.csv,2026-12-24 23:10:00
+m00173,13/10/2020,60+,concession,b02,zz72dt,members.csv,2026-12-24 23:10:00
+m00174,16/05/2024,35-59,standard,b03,zz8 8jz,members.csv,2026-12-24 23:10:00
+m00175,29/05/2016,12-17,junior,b03,zz6 4eh,members.csv,2026-12-24 23:10:00
+m00176,21/07/2024,18-34,standard,b03,,members.csv,2026-12-24 23:10:00
+m00177,30/08/2016,under 12,junior,b03,zz7 2qh,members.csv,2026-12-24 23:10:00
+m00178,02/05/2016,18-34,standard,b01,zz6 8wh,members.csv,2026-12-24 23:10:00
+m00179,25/03/2022,35-59,standard,b01,zz3 4bp,members.csv,2026-12-24 23:10:00
+m00180,27/07/2021,35-59,standard,b05,zz9 2af,members.csv,2026-12-24 23:10:00
+m00181,12/03/2021,60+,standard,b07,,members.csv,2026-12-24 23:10:00
+m00182,14/01/2023,under 12,junior,b04,zz3 3ej,members.csv,2026-12-24 23:10:00
+m00183,03/01/2022,under 12,junior,b01,zz9 9sj,members.csv,2026-12-24 23:10:00
+m00184,22/11/2015,12-17,junior,b02,zz16ag,members.csv,2026-12-24 23:10:00
+m00185,20/04/2021,60+,concession,b07,zz3 1ja,members.csv,2026-12-24 23:10:00
+m00186,31/07/2020,12-17,junior,b03,zz2 1fl,members.csv,2026-12-24 23:10:00
+m00187,13/03/2020,18-34,standard,b02,zz9 9sw,members.csv,2026-12-24 23:10:00
+m00188,06/05/2018,under 12,junior,b01,zz4 8pr,members.csv,2026-12-24 23:10:00
+m00189,27/02/2024,18-34,standard,b06,zz87we,members.csv,2026-12-24 23:10:00
+m00190,30/06/2020,35-59,standard,b02,zz4 2du,members.csv,2026-12-24 23:10:00
+m00191,13/10/2025,under 12,junior,b06,zz6 4fg,members.csv,2026-12-24 23:10:00
+m00192,08/04/2022,18-34,standard,b02,zz3 3qn,members.csv,2026-12-24 23:10:00
+m00193,18/07/2025,60+,concession,b03,zz1 9dq,members.csv,2026-12-24 23:10:00
+m00194,28/11/2023,12-17,junior,b02,zz3 9jr,members.csv,2026-12-24 23:10:00
+m00195,10/07/2017,35-59,standard,b05,zz8 9ln,members.csv,2026-12-24 23:10:00
+m00196,11/10/2019,12-17,junior,b06,zz8 1gq,members.csv,2026-12-24 23:10:00
+m00197,09/03/2017,35-59,standard,b07,zz8 2xr,members.csv,2026-12-24 23:10:00
+m00198,13/09/2016,18-34,standard,b07,,members.csv,2026-12-24 23:10:00
+m00199,09/05/2023,under 12,junior,b03,zz61yb,members.csv,2026-12-24 23:10:00
+m00200,18/12/2022,35-59,standard,b03,zz9 4ww,members.csv,2026-12-24 23:10:00
+m00201,11/05/2024,12-17,junior,b01,zz8 9zh,members.csv,2026-12-24 23:10:00
+m00202,01/06/2016,18-34,standard,b05,zz4 2jx,members.csv,2026-12-24 23:10:00
+m00203,08/08/2022,35-59,standard,b03,zz9 4xy,members.csv,2026-12-24 23:10:00
+m00204,19/07/2018,35-59,standard,b03,zz7 9ej,members.csv,2026-12-24 23:10:00
+m00205,27/02/2016,35-59,standard,b04,zz1 3yp,members.csv,2026-12-24 23:10:00
+m00206,16/09/2024,18-34,standard,b02,zz4 8we,members.csv,2026-12-24 23:10:00
+m00207,24/09/2024,under 12,junior,b01,zz35jw,members.csv,2026-12-24 23:10:00
+m00208,28/07/2021,35-59,standard,b07,zz89pt,members.csv,2026-12-24 23:10:00
+m00209,17/01/2022,60+,standard,b02,,members.csv,2026-12-24 23:10:00
+m00210,10/12/2020,under 12,junior,b03,,members.csv,2026-12-24 23:10:00
+m00211,02/12/2020,60+,standard,b01,zz18bx,members.csv,2026-12-24 23:10:00
+m00212,31/01/2023,60+,standard,b06,zz2 2rq,members.csv,2026-12-24 23:10:00
+m00213,15/06/2017,35-59,standard,b01,zz3 4ba,members.csv,2026-12-24 23:10:00
+m00214,04/01/2022,18-34,standard,b02,zz9 7yw,members.csv,2026-12-24 23:10:00
+m00215,30/06/2015,12-17,junior,b03,zz2 8qs,members.csv,2026-12-24 23:10:00
+m00216,08/08/2015,under 12,junior,b05,zz3 2be,members.csv,2026-12-24 23:10:00
+m00217,21/10/2020,35-59,standard,b07,zz1 1sg,members.csv,2026-12-24 23:10:00
+m00218,05/04/2023,18-34,standard,b02,,members.csv,2026-12-24 23:10:00
+m00219,09/10/2021,12-17,junior,b07,zz3 2jb,members.csv,2026-12-24 23:10:00
+m00220,13/01/2018,60+,standard,b05,zz5 8tq,members.csv,2026-12-24 23:10:00
+m00221,25/01/2025,60+,concession,b06,zz8 4wu,members.csv,2026-12-24 23:10:00
+m00222,20/12/2017,35-59,standard,b02,zz2 1xd,members.csv,2026-12-24 23:10:00
+m00223,04/08/2024,60+,concession,b01,zz6 2yy,members.csv,2026-12-24 23:10:00
+m00224,24/01/2025,18-34,standard,b08,zz9 1de,members.csv,2026-12-24 23:10:00
+m00225,27/10/2024,35-59,standard,b04,zz7 4uy,members.csv,2026-12-24 23:10:00
+m00226,22/10/2020,35-59,standard,b03,zz2 8gu,members.csv,2026-12-24 23:10:00
+m00227,11/11/2021,35-59,standard,b08,zz5 5zu,members.csv,2026-12-24 23:10:00
+m00228,12/05/2022,35-59,standard,b01,zz1 4dq,members.csv,2026-12-24 23:10:00
+m00229,12/06/2022,35-59,standard,b07,zz1 7rf,members.csv,2026-12-24 23:10:00
+m00230,12/06/2022,18-34,standard,b07,zz9 6xl,members.csv,2026-12-24 23:10:00
+m00231,13/11/2018,35-59,standard,b04,zz7 7zl,members.csv,2026-12-24 23:10:00
+m00232,07/10/2015,35-59,standard,b07,zz9 2wd,members.csv,2026-12-24 23:10:00
+m00233,05/04/2017,18-34,standard,b03,zz2 8sz,members.csv,2026-12-24 23:10:00
+m00234,28/06/2015,18-34,standard,b05,zz2 6pa,members.csv,2026-12-24 23:10:00
+m00235,06/03/2024,12-17,junior,b02,zz5 8ju,members.csv,2026-12-24 23:10:00
+m00236,15/08/2021,35-59,standard,b07,zz5 6bx,members.csv,2026-12-24 23:10:00
+m00237,05/09/2016,under 12,junior,b05,zz4 9yn,members.csv,2026-12-24 23:10:00
+m00238,21/03/2017,12-17,junior,b07,zz4 9bq,members.csv,2026-12-24 23:10:00
+m00239,11/05/2022,18-34,standard,b02,zz9 5du,members.csv,2026-12-24 23:10:00
+m00240,09/08/2017,18-34,standard,b01,zz8 2zp,members.csv,2026-12-24 23:10:00
+m00241,31/12/2023,35-59,standard,b07,zz5 6hl,members.csv,2026-12-24 23:10:00
+m00242,25/01/2015,18-34,standard,b02,zz99ej,members.csv,2026-12-24 23:10:00
+m00243,01/03/2020,12-17,junior,b07,zz3 3dr,members.csv,2026-12-24 23:10:00
+m00244,20/05/2016,60+,concession,b03,zz7 6yj,members.csv,2026-12-24 23:10:00
+m00245,26/05/2023,35-59,standard,b05,,members.csv,2026-12-24 23:10:00
+m00246,13/12/2017,12-17,junior,b07,zz7 2lz,members.csv,2026-12-24 23:10:00
+m00247,21/07/2018,35-59,standard,b07,zz3 9xb,members.csv,2026-12-24 23:10:00
+m00248,23/04/2017,18-34,standard,b05,zz4 2de,members.csv,2026-12-24 23:10:00
+m00249,02/11/2021,18-34,standard,b03,,members.csv,2026-12-24 23:10:00
+m00250,26/07/2023,under 12,junior,b07,zz6 3hq,members.csv,2026-12-24 23:10:00
+m00251,05/05/2024,18-34,standard,b04,zz9 8fq,members.csv,2026-12-24 23:10:00
+m00252,04/03/2020,18-34,standard,b05,zz2 4xd,members.csv,2026-12-24 23:10:00
+m00253,03/07/2024,35-59,standard,b01,zz3 5pr,members.csv,2026-12-24 23:10:00
+m00254,07/02/2025,under 12,junior,b08,zz5 6hs,members.csv,2026-12-24 23:10:00
+m00255,05/02/2025,18-34,standard,b01,zz8 4rs,members.csv,2026-12-24 23:10:00
+m00256,28/11/2023,60+,concession,b01,zz4 1jg,members.csv,2026-12-24 23:10:00
+m00257,18/10/2025,35-59,standard,b01,zz1 4te,members.csv,2026-12-24 23:10:00
+m00258,25/01/2024,35-59,standard,b06,zz3 5zz,members.csv,2026-12-24 23:10:00
+m00259,01/08/2022,35-59,standard,b01,,members.csv,2026-12-24 23:10:00
+m00260,10/02/2020,18-34,standard,b03,zz17fx,members.csv,2026-12-24 23:10:00
+m00261,31/08/2017,60+,standard,b07,zz4 2as,members.csv,2026-12-24 23:10:00
+m00262,26/01/2019,under 12,junior,b07,zz9 8sp,members.csv,2026-12-24 23:10:00
+m00263,12/03/2015,35-59,standard,b06,zz3 7qn,members.csv,2026-12-24 23:10:00
+m00264,16/07/2019,60+,standard,b07,zz6 9fn,members.csv,2026-12-24 23:10:00
+m00265,30/04/2022,12-17,junior,b01,,members.csv,2026-12-24 23:10:00
+m00266,28/06/2022,60+,standard,b04,zz3 9jx,members.csv,2026-12-24 23:10:00
+m00267,29/05/2022,12-17,junior,b01,zz2 6dd,members.csv,2026-12-24 23:10:00
+m00268,24/12/2022,60+,standard,b05,zz5 6eh,members.csv,2026-12-24 23:10:00
+m00269,01/07/2017,18-34,standard,b05,zz6 7lp,members.csv,2026-12-24 23:10:00
+m00270,02/12/2016,under 12,junior,b01,zz7 7wt,members.csv,2026-12-24 23:10:00
+m00271,11/10/2019,35-59,standard,b06,zz9 6lw,members.csv,2026-12-24 23:10:00
+m00272,14/05/2025,35-59,standard,b03,zz45px,members.csv,2026-12-24 23:10:00
+m00273,17/04/2022,18-34,standard,b03,zz6 4uu,members.csv,2026-12-24 23:10:00
+m00274,25/04/2022,under 12,junior,b02,zz9 4lp,members.csv,2026-12-24 23:10:00
+m00275,13/04/2018,18-34,standard,b01,zz6 4qe,members.csv,2026-12-24 23:10:00
+m00276,03/07/2018,35-59,standard,b03,zz5 7zj,members.csv,2026-12-24 23:10:00
+m00277,21/12/2017,35-59,standard,b01,zz6 6pw,members.csv,2026-12-24 23:10:00
+m00278,27/05/2024,18-34,standard,b03,zz2 4wu,members.csv,2026-12-24 23:10:00
+m00279,14/10/2025,60+,concession,b05,,members.csv,2026-12-24 23:10:00
+m00280,30/12/2020,18-34,standard,b03,zz1 9hh,members.csv,2026-12-24 23:10:00
+m00281,19/10/2018,35-59,standard,b02,zz3 3nu,members.csv,2026-12-24 23:10:00
+m00282,27/06/2020,12-17,junior,b05,zz9 4df,members.csv,2026-12-24 23:10:00
+m00283,19/02/2015,35-59,standard,b01,zz6 4dt,members.csv,2026-12-24 23:10:00
+m00284,16/03/2019,60+,concession,b05,zz4 9pp,members.csv,2026-12-24 23:10:00
+m00285,26/12/2022,35-59,standard,b04,zz7 5ls,members.csv,2026-12-24 23:10:00
+m00286,30/04/2024,35-59,standard,b07,,members.csv,2026-12-24 23:10:00
+m00287,21/08/2015,35-59,standard,b02,zz12eu,members.csv,2026-12-24 23:10:00
+m00288,29/09/2019,18-34,standard,b05,zz9 5gy,members.csv,2026-12-24 23:10:00
+m00289,14/06/2021,18-34,standard,b05,zz5 6uf,members.csv,2026-12-24 23:10:00
+m00290,06/06/2019,35-59,standard,b01,zz4 9wy,members.csv,2026-12-24 23:10:00
+m00291,30/09/2024,35-59,standard,b06,zz1 3jf,members.csv,2026-12-24 23:10:00
+m00292,30/03/2018,35-59,standard,b03,zz5 3gt,members.csv,2026-12-24 23:10:00
+m00293,08/08/2017,60+,standard,b03,zz3 8qf,members.csv,2026-12-24 23:10:00
+m00294,16/12/2021,12-17,junior,b03,,members.csv,2026-12-24 23:10:00
+m00295,11/09/2025,35-59,standard,b03,zz92et,members.csv,2026-12-24 23:10:00
+m00296,01/05/2016,12-17,junior,b08,zz8 2gr,members.csv,2026-12-24 23:10:00
+m00297,18/09/2025,35-59,standard,b01,zz9 7zj,members.csv,2026-12-24 23:10:00
+m00298,17/05/2022,60+,concession,b05,zz6 1nx,members.csv,2026-12-24 23:10:00
+m00299,28/06/2021,35-59,standard,b01,zz4 9nw,members.csv,2026-12-24 23:10:00
+m00300,21/11/2018,12-17,junior,b05,zz6 3hy,members.csv,2026-12-24 23:10:00
+m00301,30/05/2021,18-34,standard,b02,zz5 4wq,members.csv,2026-12-24 23:10:00
+m00302,18/05/2025,35-59,standard,b01,zz5 2xq,members.csv,2026-12-24 23:10:00
+m00303,28/12/2024,60+,standard,b01,zz3 5rf,members.csv,2026-12-24 23:10:00
+m00304,31/08/2023,18-34,standard,b02,zz7 6dw,members.csv,2026-12-24 23:10:00
+m00305,27/10/2016,60+,concession,b06,zz1 2py,members.csv,2026-12-24 23:10:00
+m00306,19/07/2025,60+,concession,b02,zz3 7ss,members.csv,2026-12-24 23:10:00
+m00307,25/01/2024,18-34,standard,b02,zz1 5br,members.csv,2026-12-24 23:10:00
+m00308,10/09/2020,18-34,standard,b05,zz2 1sb,members.csv,2026-12-24 23:10:00
+m00309,26/04/2024,18-34,standard,b03,zz4 7qy,members.csv,2026-12-24 23:10:00
+m00310,02/12/2023,18-34,standard,b05,zz66en,members.csv,2026-12-24 23:10:00
+m00311,17/12/2015,under 12,junior,b01,zz5 8hy,members.csv,2026-12-24 23:10:00
+m00312,21/02/2020,60+,concession,b05,zz4 3fq,members.csv,2026-12-24 23:10:00
+m00313,22/02/2019,18-34,standard,b02,zz6 9ha,members.csv,2026-12-24 23:10:00
+m00314,30/11/2022,60+,standard,b08,zz6 5nh,members.csv,2026-12-24 23:10:00
+m00315,28/01/2019,35-59,standard,b06,zz8 7ls,members.csv,2026-12-24 23:10:00
+m00316,13/04/2017,18-34,standard,b08,zz3 7jt,members.csv,2026-12-24 23:10:00
+m00317,23/01/2018,60+,concession,b02,zz9 3lq,members.csv,2026-12-24 23:10:00
+m00318,03/01/2022,18-34,standard,b05,zz5 3sn,members.csv,2026-12-24 23:10:00
+m00319,27/03/2022,under 12,junior,b07,zz8 2ba,members.csv,2026-12-24 23:10:00
+m00320,16/05/2018,18-34,standard,b02,zz4 2wd,members.csv,2026-12-24 23:10:00
+m00321,16/10/2018,35-59,standard,b06,zz6 1au,members.csv,2026-12-24 23:10:00
+m00322,13/12/2019,18-34,standard,b06,zz7 9ju,members.csv,2026-12-24 23:10:00
+m00323,27/05/2021,18-34,standard,b06,zz5 5pa,members.csv,2026-12-24 23:10:00
+m00324,27/05/2018,60+,standard,b02,zz9 9ut,members.csv,2026-12-24 23:10:00
+m00325,24/07/2023,under 12,junior,b01,zz3 3fd,members.csv,2026-12-24 23:10:00
+m00326,07/04/2017,35-59,standard,b04,zz5 6as,members.csv,2026-12-24 23:10:00
+m00327,08/02/2024,35-59,standard,b01,zz2 6jw,members.csv,2026-12-24 23:10:00
+m00328,16/06/2025,under 12,junior,b04,zz1 7jj,members.csv,2026-12-24 23:10:00
+m00329,25/05/2024,35-59,standard,b06,zz6 1ha,members.csv,2026-12-24 23:10:00
+m00330,26/03/2019,under 12,junior,b05,zz4 2zh,members.csv,2026-12-24 23:10:00
+m00331,15/02/2018,60+,concession,b07,zz8 4dp,members.csv,2026-12-24 23:10:00
+m00332,01/02/2015,18-34,standard,b06,zz7 5ft,members.csv,2026-12-24 23:10:00
+m00333,31/05/2021,35-59,standard,b07,zz3 7gy,members.csv,2026-12-24 23:10:00
+m00334,03/01/2015,60+,concession,b07,zz3 1fy,members.csv,2026-12-24 23:10:00
+m00335,29/03/2018,35-59,standard,b01,zz8 4jq,members.csv,2026-12-24 23:10:00
+m00336,02/07/2017,35-59,standard,b01,zz4 1dn,members.csv,2026-12-24 23:10:00
+m00337,19/03/2019,12-17,junior,b07,zz3 8eb,members.csv,2026-12-24 23:10:00
+m00338,20/11/2022,60+,standard,b05,zz9 1wz,members.csv,2026-12-24 23:10:00
+m00339,19/11/2023,60+,concession,b06,zz7 9nq,members.csv,2026-12-24 23:10:00
+m00340,08/11/2020,18-34,standard,b03,zz6 7df,members.csv,2026-12-24 23:10:00
+m00341,15/11/2020,18-34,standard,b03,zz2 6ux,members.csv,2026-12-24 23:10:00
+m00342,16/12/2017,under 12,junior,b02,zz21ye,members.csv,2026-12-24 23:10:00
+m00343,02/05/2020,60+,standard,b03,zz1 9tu,members.csv,2026-12-24 23:10:00
+m00344,14/12/2023,35-59,standard,b05,zz3 4jt,members.csv,2026-12-24 23:10:00
+m00345,08/07/2018,18-34,standard,b02,zz6 8bw,members.csv,2026-12-24 23:10:00
+m00346,04/08/2017,under 12,junior,b04,zz1 8rf,members.csv,2026-12-24 23:10:00
+m00347,06/04/2018,18-34,standard,b08,zz9 9ah,members.csv,2026-12-24 23:10:00
+m00348,23/07/2024,35-59,standard,b05,zz3 9zw,members.csv,2026-12-24 23:10:00
+m00349,31/07/2021,18-34,standard,b01,zz4 8tf,members.csv,2026-12-24 23:10:00
+m00350,08/01/2021,60+,standard,b06,zz3 2ae,members.csv,2026-12-24 23:10:00
+m00351,29/07/2019,12-17,junior,b08,zz1 7xe,members.csv,2026-12-24 23:10:00
+m00352,25/02/2018,60+,standard,b05,zz1 4yl,members.csv,2026-12-24 23:10:00
+m00353,13/10/2025,18-34,standard,b06,zz9 5jg,members.csv,2026-12-24 23:10:00
+m00354,16/08/2020,under 12,junior,b02,zz9 6wx,members.csv,2026-12-24 23:10:00
+m00355,03/09/2023,35-59,standard,b05,zz7 1lg,members.csv,2026-12-24 23:10:00
+m00356,21/03/2016,under 12,junior,b07,zz5 9ds,members.csv,2026-12-24 23:10:00
+m00357,02/01/2025,60+,standard,b05,zz6 1ez,members.csv,2026-12-24 23:10:00
+m00358,16/11/2023,18-34,standard,b01,zz3 1wb,members.csv,2026-12-24 23:10:00
+m00359,02/04/2024,18-34,standard,b01,zz6 2sr,members.csv,2026-12-24 23:10:00
+m00360,05/11/2021,35-59,standard,b01,zz8 1sz,members.csv,2026-12-24 23:10:00
+m00361,13/05/2022,under 12,junior,b01,zz87ss,members.csv,2026-12-24 23:10:00
+m00362,19/08/2024,35-59,standard,b02,zz1 1ty,members.csv,2026-12-24 23:10:00
+m00363,11/07/2020,18-34,standard,b01,zz8 3et,members.csv,2026-12-24 23:10:00
+m00364,31/03/2022,60+,concession,b07,zz4 9tp,members.csv,2026-12-24 23:10:00
+m00365,09/03/2025,35-59,standard,b01,zz2 1gy,members.csv,2026-12-24 23:10:00
+m00366,28/04/2018,18-34,standard,b07,zz1 5rr,members.csv,2026-12-24 23:10:00
+m00367,24/03/2022,60+,standard,b07,zz5 8wj,members.csv,2026-12-24 23:10:00
+m00368,16/04/2021,35-59,standard,b05,zz7 1xd,members.csv,2026-12-24 23:10:00
+m00369,12/08/2024,35-59,standard,b02,zz5 3qt,members.csv,2026-12-24 23:10:00
+m00370,14/06/2023,60+,concession,b03,zz9 8te,members.csv,2026-12-24 23:10:00
+m00371,16/09/2017,35-59,standard,b02,zz3 2xl,members.csv,2026-12-24 23:10:00
+m00372,16/11/2023,35-59,standard,b01,zz9 1wq,members.csv,2026-12-24 23:10:00
+m00373,16/05/2021,18-34,standard,b03,zz6 1bz,members.csv,2026-12-24 23:10:00
+m00374,30/04/2021,60+,concession,b01,zz7 2yd,members.csv,2026-12-24 23:10:00
+m00375,12/01/2016,12-17,junior,b07,zz5 8gw,members.csv,2026-12-24 23:10:00
+m00376,24/06/2017,60+,concession,b04,zz4 4wg,members.csv,2026-12-24 23:10:00
+m00377,18/07/2023,under 12,junior,b01,zz4 5st,members.csv,2026-12-24 23:10:00
+m00378,22/04/2021,35-59,standard,b06,zz3 6bh,members.csv,2026-12-24 23:10:00
+m00379,29/12/2018,60+,concession,b05,zz5 8gb,members.csv,2026-12-24 23:10:00
+m00380,04/06/2022,35-59,standard,b01,zz5 5qy,members.csv,2026-12-24 23:10:00
+m00381,06/08/2021,18-34,standard,b05,zz7 4pq,members.csv,2026-12-24 23:10:00
+m00382,24/09/2016,18-34,standard,b03,zz4 4uw,members.csv,2026-12-24 23:10:00
+m00383,22/12/2022,35-59,standard,b07,zz9 9eg,members.csv,2026-12-24 23:10:00
+m00384,08/06/2025,60+,standard,b07,zz7 8qb,members.csv,2026-12-24 23:10:00
+m00385,25/09/2019,18-34,standard,b06,zz9 1ee,members.csv,2026-12-24 23:10:00
+m00386,08/11/2022,18-34,standard,b06,zz8 3ja,members.csv,2026-12-24 23:10:00
+m00387,20/08/2017,18-34,standard,b07,zz6 2se,members.csv,2026-12-24 23:10:00
+m00388,19/04/2016,35-59,standard,b02,zz6 5wz,members.csv,2026-12-24 23:10:00
+m00389,04/11/2016,under 12,junior,b05,zz7 5az,members.csv,2026-12-24 23:10:00
+m00390,22/09/2016,60+,standard,b03,zz8 9wb,members.csv,2026-12-24 23:10:00
+m00391,23/03/2015,35-59,standard,b06,zz5 3bt,members.csv,2026-12-24 23:10:00
+m00392,20/02/2021,35-59,standard,b01,zz3 2zh,members.csv,2026-12-24 23:10:00
+m00393,31/01/2020,35-59,standard,b02,zz9 6td,members.csv,2026-12-24 23:10:00
+m00394,07/07/2016,12-17,junior,b01,zz9 6nf,members.csv,2026-12-24 23:10:00
+m00395,02/09/2024,60+,concession,b01,zz5 6bx,members.csv,2026-12-24 23:10:00
+m00396,01/07/2020,18-34,standard,b08,zz4 1ng,members.csv,2026-12-24 23:10:00
+m00397,11/03/2018,60+,concession,b05,zz7 6ye,members.csv,2026-12-24 23:10:00
+m00398,03/06/2021,18-34,standard,b08,zz3 2uw,members.csv,2026-12-24 23:10:00
+m00399,17/05/2017,60+,standard,b04,,members.csv,2026-12-24 23:10:00
+m00400,21/06/2025,60+,standard,b01,zz8 5hd,members.csv,2026-12-24 23:10:00
+m00401,08/01/2025,under 12,junior,b01,zz6 5tg,members.csv,2026-12-24 23:10:00
+m00402,30/11/2018,60+,concession,b01,zz3 3tu,members.csv,2026-12-24 23:10:00
+m00403,09/04/2023,60+,concession,b06,zz6 2ty,members.csv,2026-12-24 23:10:00
+m00404,10/03/2018,18-34,standard,b01,zz7 5rp,members.csv,2026-12-24 23:10:00
+m00405,08/08/2024,35-59,standard,b06,zz4 9wg,members.csv,2026-12-24 23:10:00
+m00406,09/04/2023,35-59,standard,b01,zz8 2wx,members.csv,2026-12-24 23:10:00
+m00407,08/12/2015,12-17,junior,b02,zz41qh,members.csv,2026-12-24 23:10:00
+m00408,04/06/2019,18-34,standard,b05,zz4 3bu,members.csv,2026-12-24 23:10:00
+m00409,01/04/2015,under 12,junior,b02,zz56eg,members.csv,2026-12-24 23:10:00
+m00410,15/09/2020,12-17,junior,b06,zz5 9ba,members.csv,2026-12-24 23:10:00
+m00411,20/12/2024,35-59,standard,b04,zz9 9fw,members.csv,2026-12-24 23:10:00
+m00412,23/01/2023,60+,standard,b02,zz3 5ay,members.csv,2026-12-24 23:10:00
+m00413,20/02/2016,18-34,standard,b08,zz5 1uu,members.csv,2026-12-24 23:10:00
+m00414,26/01/2019,under 12,junior,b01,zz8 9ln,members.csv,2026-12-24 23:10:00
+m00415,01/04/2023,35-59,standard,b05,zz1 5jb,members.csv,2026-12-24 23:10:00
+m00416,07/05/2024,60+,standard,b02,,members.csv,2026-12-24 23:10:00
+m00417,08/07/2016,under 12,junior,b05,zz6 3qx,members.csv,2026-12-24 23:10:00
+m00418,24/10/2016,12-17,junior,b01,zz36xy,members.csv,2026-12-24 23:10:00
+m00419,13/07/2017,35-59,standard,b05,zz2 4zy,members.csv,2026-12-24 23:10:00
+m00420,09/12/2024,under 12,junior,b02,zz7 3bh,members.csv,2026-12-24 23:10:00
+m00421,17/08/2019,35-59,standard,b04,zz2 6gh,members.csv,2026-12-24 23:10:00
+m00422,17/02/2021,18-34,standard,b07,zz8 9da,members.csv,2026-12-24 23:10:00
+m00423,26/08/2025,18-34,standard,b07,zz3 1rj,members.csv,2026-12-24 23:10:00
+m00424,23/05/2022,under 12,junior,b07,zz2 6bl,members.csv,2026-12-24 23:10:00
+m00425,11/07/2024,18-34,standard,b08,zz6 5xh,members.csv,2026-12-24 23:10:00
+m00426,28/03/2024,18-34,standard,b01,zz8 6xs,members.csv,2026-12-24 23:10:00
+m00427,09/01/2015,35-59,standard,b01,zz8 9yg,members.csv,2026-12-24 23:10:00
+m00428,24/04/2024,60+,concession,b01,zz4 9ex,members.csv,2026-12-24 23:10:00
+m00429,24/08/2015,35-59,standard,b04,zz4 4yj,members.csv,2026-12-24 23:10:00
+m00430,02/04/2020,12-17,junior,b04,zz6 9lj,members.csv,2026-12-24 23:10:00
+m00431,24/10/2022,18-34,standard,b04,zz6 9lf,members.csv,2026-12-24 23:10:00
+m00432,09/07/2017,18-34,standard,b02,zz5 5tl,members.csv,2026-12-24 23:10:00
+m00433,28/11/2023,under 12,junior,b01,zz2 4gd,members.csv,2026-12-24 23:10:00
+m00434,22/08/2018,60+,concession,b06,zz3 9hw,members.csv,2026-12-24 23:10:00
+m00435,12/01/2017,35-59,standard,b01,zz7 5fy,members.csv,2026-12-24 23:10:00
+m00436,22/03/2020,60+,concession,b07,zz43tl,members.csv,2026-12-24 23:10:00
+m00437,09/11/2018,under 12,junior,b06,zz79nn,members.csv,2026-12-24 23:10:00
+m00438,07/12/2023,60+,standard,b01,,members.csv,2026-12-24 23:10:00
+m00439,12/08/2017,60+,standard,b08,zz1 5xp,members.csv,2026-12-24 23:10:00
+m00440,21/10/2020,18-34,standard,b04,zz3 1ft,members.csv,2026-12-24 23:10:00
+m00441,22/02/2021,18-34,standard,b05,zz7 4ue,members.csv,2026-12-24 23:10:00
+m00442,12/01/2018,60+,standard,b01,zz2 8bt,members.csv,2026-12-24 23:10:00
+m00443,07/05/2017,35-59,standard,b01,zz95aj,members.csv,2026-12-24 23:10:00
+m00444,22/01/2025,60+,concession,b01,zz9 4jd,members.csv,2026-12-24 23:10:00
+m00445,25/11/2016,35-59,standard,b04,zz3 9hq,members.csv,2026-12-24 23:10:00
+m00446,01/02/2018,60+,concession,b01,zz5 4ft,members.csv,2026-12-24 23:10:00
+m00447,04/02/2019,35-59,standard,b07,zz7 1en,members.csv,2026-12-24 23:10:00
+m00448,30/06/2017,35-59,standard,b04,zz5 7bj,members.csv,2026-12-24 23:10:00
+m00449,17/02/2019,18-34,standard,b02,zz2 9xf,members.csv,2026-12-24 23:10:00
+m00450,23/10/2020,35-59,standard,b01,zz5 2zh,members.csv,2026-12-24 23:10:00
+m00451,05/12/2018,35-59,standard,b06,zz9 3yy,members.csv,2026-12-24 23:10:00
+m00452,24/11/2015,60+,concession,b04,zz7 3xd,members.csv,2026-12-24 23:10:00
+m00453,07/01/2022,18-34,standard,b01,zz2 1da,members.csv,2026-12-24 23:10:00
+m00454,30/12/2018,35-59,standard,b04,zz7 7rb,members.csv,2026-12-24 23:10:00
+m00455,15/07/2015,35-59,standard,b05,zz2 6af,members.csv,2026-12-24 23:10:00
+m00456,24/12/2023,under 12,junior,b05,zz6 5gf,members.csv,2026-12-24 23:10:00
+m00457,29/05/2024,60+,standard,b08,zz5 9nx,members.csv,2026-12-24 23:10:00
+m00458,29/11/2017,35-59,standard,b01,,members.csv,2026-12-24 23:10:00
+m00459,03/03/2018,18-34,standard,b01,zz4 3sg,members.csv,2026-12-24 23:10:00
+m00460,28/02/2023,18-34,standard,b06,zz1 9yj,members.csv,2026-12-24 23:10:00
+m00461,14/09/2018,60+,standard,b03,zz1 2pg,members.csv,2026-12-24 23:10:00
+m00462,17/09/2016,35-59,standard,b03,zz5 7xr,members.csv,2026-12-24 23:10:00
+m00463,25/02/2022,18-34,standard,b08,zz3 7sz,members.csv,2026-12-24 23:10:00
+m00464,25/05/2025,35-59,standard,b06,zz8 9ey,members.csv,2026-12-24 23:10:00
+m00465,16/03/2017,18-34,standard,b03,zz5 1ex,members.csv,2026-12-24 23:10:00
+m00466,19/07/2025,60+,concession,b06,zz7 4wq,members.csv,2026-12-24 23:10:00
+m00467,31/05/2023,under 12,junior,b02,zz6 7wr,members.csv,2026-12-24 23:10:00
+m00468,01/06/2024,35-59,standard,b06,zz3 5pg,members.csv,2026-12-24 23:10:00
+m00469,31/01/2017,under 12,junior,b07,zz3 7wf,members.csv,2026-12-24 23:10:00
+m00470,31/08/2021,12-17,junior,b03,zz66xh,members.csv,2026-12-24 23:10:00
+m00471,29/09/2021,under 12,junior,b01,zz8 6ue,members.csv,2026-12-24 23:10:00
+m00472,01/12/2019,60+,standard,b04,zz53pw,members.csv,2026-12-24 23:10:00
+m00473,05/06/2016,60+,concession,b04,zz6 1db,members.csv,2026-12-24 23:10:00
+m00474,26/06/2025,18-34,standard,b02,zz3 4pa,members.csv,2026-12-24 23:10:00
+m00475,09/10/2015,60+,standard,b01,zz7 9un,members.csv,2026-12-24 23:10:00
+m00476,29/01/2018,under 12,junior,b03,zz8 4fg,members.csv,2026-12-24 23:10:00
+m00477,06/02/2015,60+,standard,b03,zz4 1fy,members.csv,2026-12-24 23:10:00
+m00478,02/02/2019,35-59,standard,b01,zz6 7ww,members.csv,2026-12-24 23:10:00
+m00479,29/05/2021,18-34,standard,b07,zz5 3xz,members.csv,2026-12-24 23:10:00
+m00480,01/01/2025,35-59,standard,b02,zz2 4qg,members.csv,2026-12-24 23:10:00
+m00481,22/07/2020,60+,concession,b03,zz5 2wr,members.csv,2026-12-24 23:10:00
+m00482,26/05/2025,12-17,junior,b01,zz2 5wd,members.csv,2026-12-24 23:10:00
+m00483,28/03/2017,18-34,standard,b01,zz9 6qr,members.csv,2026-12-24 23:10:00
+m00484,09/05/2018,under 12,junior,b03,zz7 5xf,members.csv,2026-12-24 23:10:00
+m00485,05/10/2023,18-34,standard,b04,zz9 4zx,members.csv,2026-12-24 23:10:00
+m00486,06/01/2018,35-59,standard,b06,zz8 8fl,members.csv,2026-12-24 23:10:00
+m00487,01/04/2018,under 12,junior,b07,zz7 8qd,members.csv,2026-12-24 23:10:00
+m00488,16/07/2017,18-34,standard,b08,zz6 7sn,members.csv,2026-12-24 23:10:00
+m00489,15/02/2024,35-59,standard,b03,zz59ly,members.csv,2026-12-24 23:10:00
+m00490,17/06/2022,18-34,standard,b03,zz3 7sq,members.csv,2026-12-24 23:10:00
+m00491,24/11/2018,12-17,junior,b08,zz1 8hb,members.csv,2026-12-24 23:10:00
+m00492,31/07/2025,60+,concession,b01,zz7 9ny,members.csv,2026-12-24 23:10:00
+m00493,19/08/2022,35-59,standard,b01,zz8 1ue,members.csv,2026-12-24 23:10:00
+m00494,16/03/2016,under 12,junior,b08,zz6 1jn,members.csv,2026-12-24 23:10:00
+m00495,20/04/2019,60+,concession,b07,zz7 1rd,members.csv,2026-12-24 23:10:00
+m00496,10/05/2017,18-34,standard,b05,zz76za,members.csv,2026-12-24 23:10:00
+m00497,03/09/2021,35-59,standard,b02,zz8 6gd,members.csv,2026-12-24 23:10:00
+m00498,07/11/2024,12-17,junior,b03,zz7 8fz,members.csv,2026-12-24 23:10:00
+m00499,28/09/2024,35-59,standard,b05,zz9 5ts,members.csv,2026-12-24 23:10:00
+m00500,02/11/2015,60+,concession,b04,zz7 3hf,members.csv,2026-12-24 23:10:00
+m00501,27/09/2015,60+,concession,b01,zz92dg,members.csv,2026-12-24 23:10:00
+m00502,17/11/2022,18-34,standard,b03,,members.csv,2026-12-24 23:10:00
+m00503,18/11/2023,35-59,standard,b01,zz5 8pr,members.csv,2026-12-24 23:10:00
+m00504,26/07/2024,35-59,standard,b02,zz9 5ua,members.csv,2026-12-24 23:10:00
+m00505,13/11/2019,35-59,standard,b06,zz8 4aq,members.csv,2026-12-24 23:10:00
+m00506,02/01/2024,60+,standard,b07,zz9 8ug,members.csv,2026-12-24 23:10:00
+m00507,02/08/2025,18-34,standard,b08,zz46wh,members.csv,2026-12-24 23:10:00
+m00508,21/08/2019,35-59,standard,b03,zz25pr,members.csv,2026-12-24 23:10:00
+m00509,17/11/2015,18-34,standard,b01,zz1 7ds,members.csv,2026-12-24 23:10:00
+m00510,24/06/2025,18-34,standard,b01,zz3 4hu,members.csv,2026-12-24 23:10:00
+m00511,20/06/2025,60+,standard,b03,zz4 5yu,members.csv,2026-12-24 23:10:00
+m00512,10/08/2021,18-34,standard,b07,zz7 7nf,members.csv,2026-12-24 23:10:00
+m00513,23/10/2023,35-59,standard,b08,zz9 6en,members.csv,2026-12-24 23:10:00
+m00514,15/12/2018,60+,concession,b01,zz4 2qp,members.csv,2026-12-24 23:10:00
+m00515,03/12/2020,60+,standard,b01,zz5 8pq,members.csv,2026-12-24 23:10:00
+m00516,15/01/2015,60+,standard,b08,,members.csv,2026-12-24 23:10:00
+m00517,02/05/2024,under 12,junior,b01,zz3 4fr,members.csv,2026-12-24 23:10:00
+m00518,22/03/2018,18-34,standard,b02,zz6 8dd,members.csv,2026-12-24 23:10:00
+m00519,04/04/2023,35-59,standard,b08,zz9 9et,members.csv,2026-12-24 23:10:00
+m00520,11/05/2022,60+,concession,b02,zz4 3ey,members.csv,2026-12-24 23:10:00
+m00521,09/12/2017,35-59,standard,b07,,members.csv,2026-12-24 23:10:00
+m00522,06/09/2019,12-17,junior,b05,zz7 3yt,members.csv,2026-12-24 23:10:00
+m00523,19/04/2024,60+,concession,b02,zz1 8uz,members.csv,2026-12-24 23:10:00
+m00524,15/10/2020,60+,concession,b04,zz8 8nh,members.csv,2026-12-24 23:10:00
+m00525,31/10/2017,35-59,standard,b04,zz31fw,members.csv,2026-12-24 23:10:00
+m00526,24/02/2016,60+,standard,b04,zz8 2bx,members.csv,2026-12-24 23:10:00
+m00527,07/07/2017,under 12,junior,b04,zz47pf,members.csv,2026-12-24 23:10:00
+m00528,28/08/2019,under 12,junior,b05,zz7 8tq,members.csv,2026-12-24 23:10:00
+m00529,15/01/2017,18-34,standard,b04,zz54qh,members.csv,2026-12-24 23:10:00
+m00530,24/02/2019,60+,standard,b01,zz6 4sl,members.csv,2026-12-24 23:10:00
+m00531,19/06/2023,60+,standard,b03,zz2 1qe,members.csv,2026-12-24 23:10:00
+m00532,23/02/2016,35-59,standard,b01,zz6 1fl,members.csv,2026-12-24 23:10:00
+m00533,22/10/2015,35-59,standard,b01,zz2 2ax,members.csv,2026-12-24 23:10:00
+m00534,01/05/2017,35-59,standard,b01,zz71dj,members.csv,2026-12-24 23:10:00
+m00535,05/07/2017,18-34,standard,b05,zz62ed,members.csv,2026-12-24 23:10:00
+m00536,08/07/2015,35-59,standard,b08,zz7 1rh,members.csv,2026-12-24 23:10:00
+m00537,11/06/2024,60+,concession,b05,,members.csv,2026-12-24 23:10:00
+m00538,12/08/2016,under 12,junior,b07,zz15zy,members.csv,2026-12-24 23:10:00
+m00539,09/04/2019,35-59,standard,b01,,members.csv,2026-12-24 23:10:00
+m00540,24/10/2020,under 12,junior,b01,zz1 3by,members.csv,2026-12-24 23:10:00
+m00541,13/08/2017,12-17,junior,b01,zz4 8eh,members.csv,2026-12-24 23:10:00
+m00542,28/10/2018,35-59,standard,b06,zz9 4tp,members.csv,2026-12-24 23:10:00
+m00543,09/01/2022,18-34,standard,b05,zz1 4bd,members.csv,2026-12-24 23:10:00
+m00544,11/07/2016,18-34,standard,b06,zz9 5hf,members.csv,2026-12-24 23:10:00
+m00545,23/04/2024,18-34,standard,b03,zz4 1yy,members.csv,2026-12-24 23:10:00
+m00546,20/02/2024,35-59,standard,b05,zz19tu,members.csv,2026-12-24 23:10:00
+m00547,24/02/2025,18-34,standard,b01,zz5 4nf,members.csv,2026-12-24 23:10:00
+m00548,03/09/2025,35-59,standard,b01,zz7 9tz,members.csv,2026-12-24 23:10:00
+m00549,24/03/2015,35-59,standard,b07,zz99sy,members.csv,2026-12-24 23:10:00
+m00550,23/09/2016,under 12,junior,b01,zz2 1ul,members.csv,2026-12-24 23:10:00
+m00551,08/11/2022,60+,concession,b07,zz7 8qz,members.csv,2026-12-24 23:10:00
+m00552,18/01/2018,35-59,standard,b03,zz3 1dj,members.csv,2026-12-24 23:10:00
+m00553,31/05/2015,60+,concession,b03,zz2 4hn,members.csv,2026-12-24 23:10:00
+m00554,21/04/2020,35-59,standard,b05,zz5 5gu,members.csv,2026-12-24 23:10:00
+m00555,31/10/2015,35-59,standard,b05,zz8 2nn,members.csv,2026-12-24 23:10:00
+m00556,01/06/2018,35-59,standard,b08,zz7 5gp,members.csv,2026-12-24 23:10:00
+m00557,04/04/2024,under 12,junior,b06,zz34bt,members.csv,2026-12-24 23:10:00
+m00558,02/02/2024,18-34,standard,b02,zz5 4yf,members.csv,2026-12-24 23:10:00
+m00559,02/11/2022,35-59,standard,b01,zz1 3nj,members.csv,2026-12-24 23:10:00
+m00560,25/02/2018,35-59,standard,b01,zz1 9pn,members.csv,2026-12-24 23:10:00
+m00561,09/02/2015,35-59,standard,b04,zz93sw,members.csv,2026-12-24 23:10:00
+m00562,08/07/2015,60+,concession,b01,zz6 1qj,members.csv,2026-12-24 23:10:00
+m00563,09/08/2017,60+,concession,b07,zz51bh,members.csv,2026-12-24 23:10:00
+m00564,15/07/2020,18-34,standard,b05,zz5 5ug,members.csv,2026-12-24 23:10:00
+m00565,30/04/2017,under 12,junior,b02,zz2 6zd,members.csv,2026-12-24 23:10:00
+m00566,29/06/2024,18-34,standard,b05,zz5 3fy,members.csv,2026-12-24 23:10:00
+m00567,21/12/2019,35-59,standard,b07,zz4 8xz,members.csv,2026-12-24 23:10:00
+m00568,12/11/2016,60+,concession,b02,zz55sw,members.csv,2026-12-24 23:10:00
+m00569,27/09/2015,under 12,junior,b04,zz7 4pn,members.csv,2026-12-24 23:10:00
+m00570,24/02/2018,12-17,junior,b03,zz85xj,members.csv,2026-12-24 23:10:00
+m00571,09/07/2018,under 12,junior,b06,zz2 3jq,members.csv,2026-12-24 23:10:00
+m00572,19/05/2021,60+,concession,b08,zz5 9xr,members.csv,2026-12-24 23:10:00
+m00573,18/04/2025,60+,concession,b06,zz5 8uf,members.csv,2026-12-24 23:10:00
+m00574,27/10/2022,60+,concession,b02,zz2 1ws,members.csv,2026-12-24 23:10:00
+m00575,11/12/2022,18-34,standard,b02,zz1 4wz,members.csv,2026-12-24 23:10:00
+m00576,23/04/2019,18-34,standard,b07,zz7 2fj,members.csv,2026-12-24 23:10:00
+m00577,20/05/2020,60+,standard,b07,zz1 6ge,members.csv,2026-12-24 23:10:00
+m00578,09/10/2015,60+,standard,b02,zz9 4yz,members.csv,2026-12-24 23:10:00
+m00579,25/03/2015,35-59,standard,b08,zz3 8bq,members.csv,2026-12-24 23:10:00
+m00580,18/01/2016,60+,concession,b05,zz2 1qy,members.csv,2026-12-24 23:10:00
+m00581,22/07/2022,12-17,junior,b05,zz5 1zu,members.csv,2026-12-24 23:10:00
+m00582,06/11/2023,12-17,junior,b08,zz1 4ff,members.csv,2026-12-24 23:10:00
+m00583,18/01/2023,under 12,junior,b06,zz2 6un,members.csv,2026-12-24 23:10:00
+m00584,27/02/2019,12-17,junior,b08,zz6 2ss,members.csv,2026-12-24 23:10:00
+m00585,19/11/2018,18-34,standard,b01,zz18gg,members.csv,2026-12-24 23:10:00
+m00586,12/07/2021,18-34,standard,b01,zz8 9aa,members.csv,2026-12-24 23:10:00
+m00587,08/02/2020,60+,standard,b07,zz35da,members.csv,2026-12-24 23:10:00
+m00588,16/04/2016,18-34,standard,b05,zz4 5bw,members.csv,2026-12-24 23:10:00
+m00589,18/10/2020,60+,concession,b06,zz1 3tf,members.csv,2026-12-24 23:10:00
+m00590,27/04/2023,35-59,standard,b06,zz17rq,members.csv,2026-12-24 23:10:00
+m00591,25/06/2015,under 12,junior,b02,zz34pf,members.csv,2026-12-24 23:10:00
+m00592,04/04/2019,60+,concession,b03,zz3 3nd,members.csv,2026-12-24 23:10:00
+m00593,25/09/2024,18-34,standard,b02,zz5 9gj,members.csv,2026-12-24 23:10:00
+m00594,09/01/2019,12-17,junior,b07,zz6 7wn,members.csv,2026-12-24 23:10:00
+m00595,27/06/2025,18-34,standard,b07,zz1 7xd,members.csv,2026-12-24 23:10:00
+m00596,18/08/2017,35-59,standard,b07,zz2 1xw,members.csv,2026-12-24 23:10:00
+m00597,25/07/2018,18-34,standard,b01,zz2 2wf,members.csv,2026-12-24 23:10:00
+m00598,30/10/2018,60+,standard,b04,zz4 3bj,members.csv,2026-12-24 23:10:00
+m00599,30/12/2017,under 12,junior,b01,zz11ld,members.csv,2026-12-24 23:10:00
+m00600,07/04/2016,12-17,junior,b07,zz6 4pz,members.csv,2026-12-24 23:10:00
+m00601,23/02/2019,35-59,standard,b03,zz3 9xg,members.csv,2026-12-24 23:10:00
+m00602,12/07/2016,35-59,standard,b06,zz1 7gy,members.csv,2026-12-24 23:10:00
+m00603,12/05/2023,60+,standard,b04,zz1 1zj,members.csv,2026-12-24 23:10:00
+m00604,15/03/2022,60+,concession,b08,zz1 2hg,members.csv,2026-12-24 23:10:00
+m00605,11/07/2025,60+,standard,b02,zz3 6us,members.csv,2026-12-24 23:10:00
+m00606,24/06/2024,35-59,standard,b01,zz6 9tr,members.csv,2026-12-24 23:10:00
+m00607,28/10/2020,18-34,standard,b05,zz2 3gy,members.csv,2026-12-24 23:10:00
+m00608,17/08/2017,under 12,junior,b05,zz3 4bl,members.csv,2026-12-24 23:10:00
+m00609,09/09/2018,18-34,standard,b01,zz21tt,members.csv,2026-12-24 23:10:00
+m00610,24/01/2017,35-59,standard,b07,zz8 4np,members.csv,2026-12-24 23:10:00
+m00611,30/09/2024,60+,standard,b03,zz2 9rh,members.csv,2026-12-24 23:10:00
+m00612,08/03/2025,under 12,junior,b07,zz3 4gy,members.csv,2026-12-24 23:10:00
+m00613,29/01/2024,60+,concession,b04,zz6 3xt,members.csv,2026-12-24 23:10:00
+m00614,09/11/2016,35-59,standard,b01,zz9 8jb,members.csv,2026-12-24 23:10:00
+m00615,09/04/2018,60+,standard,b05,zz8 9be,members.csv,2026-12-24 23:10:00
+m00616,15/09/2017,12-17,junior,b08,zz4 2zl,members.csv,2026-12-24 23:10:00
+m00617,23/03/2021,60+,standard,b03,zz4 4jb,members.csv,2026-12-24 23:10:00
+m00618,12/02/2025,60+,concession,b06,zz8 3es,members.csv,2026-12-24 23:10:00
+m00619,01/11/2020,35-59,standard,b07,zz6 7yw,members.csv,2026-12-24 23:10:00
+m00620,14/10/2023,18-34,standard,b07,zz9 3nl,members.csv,2026-12-24 23:10:00
+m00621,10/07/2022,under 12,junior,b01,zz3 1np,members.csv,2026-12-24 23:10:00
+m00622,17/11/2020,12-17,junior,b01,zz2 2ls,members.csv,2026-12-24 23:10:00
+m00623,14/09/2015,18-34,standard,b03,zz5 2rf,members.csv,2026-12-24 23:10:00
+m00624,09/01/2016,35-59,standard,b05,zz3 8jp,members.csv,2026-12-24 23:10:00
+m00625,18/02/2024,35-59,standard,b01,zz3 8qj,members.csv,2026-12-24 23:10:00
+m00626,18/07/2018,35-59,standard,b06,zz5 9tu,members.csv,2026-12-24 23:10:00
+m00627,24/04/2016,18-34,standard,b01,zz9 3ey,members.csv,2026-12-24 23:10:00
+m00628,17/08/2025,under 12,junior,b01,zz7 4yn,members.csv,2026-12-24 23:10:00
+m00629,29/10/2024,35-59,standard,b01,zz9 3fx,members.csv,2026-12-24 23:10:00
+m00630,07/01/2016,12-17,junior,b08,zz7 7tr,members.csv,2026-12-24 23:10:00
+m00631,31/08/2017,60+,concession,b07,zz4 7fb,members.csv,2026-12-24 23:10:00
+m00632,25/07/2017,35-59,standard,b03,zz9 1fj,members.csv,2026-12-24 23:10:00
+m00633,21/08/2016,under 12,junior,b03,zz6 7rn,members.csv,2026-12-24 23:10:00
+m00634,08/06/2019,60+,concession,b08,zz8 9es,members.csv,2026-12-24 23:10:00
+m00635,30/03/2022,12-17,junior,b06,zz1 9sl,members.csv,2026-12-24 23:10:00
+m00636,02/03/2018,18-34,standard,b04,zz9 3tz,members.csv,2026-12-24 23:10:00
+m00637,07/09/2015,35-59,standard,b06,zz7 2lr,members.csv,2026-12-24 23:10:00
+m00638,02/10/2024,60+,standard,b02,zz6 2fu,members.csv,2026-12-24 23:10:00
+m00639,03/09/2015,35-59,standard,b01,zz1 6gg,members.csv,2026-12-24 23:10:00
+m00640,12/07/2019,18-34,standard,b04,zz5 1xe,members.csv,2026-12-24 23:10:00
+m00641,14/10/2016,18-34,standard,b04,zz1 3bs,members.csv,2026-12-24 23:10:00
+m00642,12/10/2020,35-59,standard,b01,zz9 4gu,members.csv,2026-12-24 23:10:00
+m00643,24/03/2015,35-59,standard,b02,zz9 5qt,members.csv,2026-12-24 23:10:00
+m00644,08/05/2019,18-34,standard,b06,zz1 7ht,members.csv,2026-12-24 23:10:00
+m00645,27/06/2017,18-34,standard,b05,zz2 7xh,members.csv,2026-12-24 23:10:00
+m00646,08/05/2019,18-34,standard,b08,zz3 7eq,members.csv,2026-12-24 23:10:00
+m00647,26/06/2017,35-59,standard,b01,zz5 8na,members.csv,2026-12-24 23:10:00
+m00648,10/01/2016,35-59,standard,b01,zz6 5st,members.csv,2026-12-24 23:10:00
+m00649,21/10/2016,35-59,standard,b04,zz1 7yr,members.csv,2026-12-24 23:10:00
+m00650,23/04/2023,60+,concession,b02,zz6 5ah,members.csv,2026-12-24 23:10:00
+m00651,27/03/2018,under 12,junior,b01,zz4 6xx,members.csv,2026-12-24 23:10:00
+m00652,31/07/2025,12-17,junior,b04,zz42qu,members.csv,2026-12-24 23:10:00
+m00653,28/07/2019,12-17,junior,b01,zz1 2fg,members.csv,2026-12-24 23:10:00
+m00654,15/12/2016,18-34,standard,b04,zz9 6nn,members.csv,2026-12-24 23:10:00
+m00655,22/02/2016,18-34,standard,b03,zz8 3lu,members.csv,2026-12-24 23:10:00
+m00656,07/02/2018,18-34,standard,b02,zz9 4he,members.csv,2026-12-24 23:10:00
+m00657,03/12/2016,60+,standard,b01,zz5 7bj,members.csv,2026-12-24 23:10:00
+m00658,27/05/2020,18-34,standard,b01,zz3 1fn,members.csv,2026-12-24 23:10:00
+m00659,03/12/2016,under 12,junior,b08,zz4 9qq,members.csv,2026-12-24 23:10:00
+m00660,03/03/2017,12-17,junior,b02,zz5 3yu,members.csv,2026-12-24 23:10:00
+m00661,21/10/2022,35-59,standard,b06,zz5 6ju,members.csv,2026-12-24 23:10:00
+m00662,29/11/2021,12-17,junior,b06,zz2 4ab,members.csv,2026-12-24 23:10:00
+m00663,22/08/2025,under 12,junior,b04,zz3 8bd,members.csv,2026-12-24 23:10:00
+m00664,03/01/2018,35-59,standard,b01,zz8 7xf,members.csv,2026-12-24 23:10:00
+m00665,05/04/2024,35-59,standard,b08,zz8 8ta,members.csv,2026-12-24 23:10:00
+m00666,17/08/2020,18-34,standard,b06,zz6 2wr,members.csv,2026-12-24 23:10:00
+m00667,30/03/2020,under 12,junior,b03,zz5 1ya,members.csv,2026-12-24 23:10:00
+m00668,16/09/2019,35-59,standard,b01,zz2 1lp,members.csv,2026-12-24 23:10:00
+m00669,23/02/2017,60+,standard,b01,zz7 2sa,members.csv,2026-12-24 23:10:00
+m00670,26/02/2022,12-17,junior,b06,zz2 7tx,members.csv,2026-12-24 23:10:00
+m00671,09/11/2021,18-34,standard,b02,zz7 8hp,members.csv,2026-12-24 23:10:00
+m00672,04/11/2020,35-59,standard,b02,zz2 6dh,members.csv,2026-12-24 23:10:00
+m00673,24/12/2023,60+,standard,b01,zz9 8yb,members.csv,2026-12-24 23:10:00
+m00674,18/01/2017,35-59,standard,b07,zz12ql,members.csv,2026-12-24 23:10:00
+m00675,28/05/2020,35-59,standard,b05,zz5 2aj,members.csv,2026-12-24 23:10:00
+m00676,12/06/2021,35-59,standard,b08,zz6 2jp,members.csv,2026-12-24 23:10:00
+m00677,31/03/2021,18-34,standard,b05,zz1 3ef,members.csv,2026-12-24 23:10:00
+m00678,02/04/2015,35-59,standard,b01,zz3 3jf,members.csv,2026-12-24 23:10:00
+m00679,13/10/2015,18-34,standard,b08,zz4 9jg,members.csv,2026-12-24 23:10:00
+m00680,28/07/2024,18-34,standard,b01,zz3 7qq,members.csv,2026-12-24 23:10:00
+m00681,13/02/2023,35-59,standard,b05,zz8 4ra,members.csv,2026-12-24 23:10:00
+m00682,18/11/2021,18-34,standard,b01,zz3 2ga,members.csv,2026-12-24 23:10:00
+m00683,01/08/2018,60+,standard,b01,,members.csv,2026-12-24 23:10:00
+m00684,01/12/2022,35-59,standard,b08,zz3 6ax,members.csv,2026-12-24 23:10:00
+m00685,27/04/2018,12-17,junior,b04,zz5 4fn,members.csv,2026-12-24 23:10:00
+m00686,19/04/2023,60+,concession,b03,zz6 2ld,members.csv,2026-12-24 23:10:00
+m00687,18/09/2015,60+,concession,b04,zz4 5sj,members.csv,2026-12-24 23:10:00
+m00688,09/01/2016,35-59,standard,b01,zz5 9eb,members.csv,2026-12-24 23:10:00
+m00689,05/03/2025,12-17,junior,b03,zz5 1jj,members.csv,2026-12-24 23:10:00
+m00690,20/07/2022,60+,standard,b07,zz1 5qb,members.csv,2026-12-24 23:10:00
+m00691,16/08/2017,under 12,junior,b03,zz5 5ud,members.csv,2026-12-24 23:10:00
+m00692,10/02/2023,60+,concession,b07,zz8 5lx,members.csv,2026-12-24 23:10:00
+m00693,16/10/2021,60+,standard,b08,,members.csv,2026-12-24 23:10:00
+m00694,27/10/2018,18-34,standard,b08,zz1 6bj,members.csv,2026-12-24 23:10:00
+m00695,04/01/2019,under 12,junior,b01,zz6 4pu,members.csv,2026-12-24 23:10:00
+m00696,08/06/2017,12-17,junior,b01,zz4 5st,members.csv,2026-12-24 23:10:00
+m00697,19/11/2022,18-34,standard,b07,zz3 2yq,members.csv,2026-12-24 23:10:00
+m00698,22/12/2019,under 12,junior,b02,zz4 6fy,members.csv,2026-12-24 23:10:00
+m00699,28/04/2025,60+,concession,b02,zz1 3as,members.csv,2026-12-24 23:10:00
+m00700,06/11/2024,under 12,junior,b02,zz7 2un,members.csv,2026-12-24 23:10:00
+m00701,16/05/2019,35-59,standard,b02,zz2 4ba,members.csv,2026-12-24 23:10:00
+m00702,18/12/2024,18-34,standard,b01,zz6 3sq,members.csv,2026-12-24 23:10:00
+m00703,19/02/2023,under 12,junior,b05,zz9 1tb,members.csv,2026-12-24 23:10:00
+m00704,07/04/2024,35-59,standard,b01,zz2 5wb,members.csv,2026-12-24 23:10:00
+m00705,13/10/2023,35-59,standard,b02,zz6 5wb,members.csv,2026-12-24 23:10:00
+m00706,08/06/2016,60+,concession,b03,zz3 8ba,members.csv,2026-12-24 23:10:00
+m00707,11/05/2018,60+,standard,b07,zz3 7tj,members.csv,2026-12-24 23:10:00
+m00708,07/08/2024,18-34,standard,b05,zz2 4nt,members.csv,2026-12-24 23:10:00
+m00709,22/10/2022,60+,concession,b01,zz8 8wq,members.csv,2026-12-24 23:10:00
+m00710,02/12/2023,35-59,standard,b06,zz8 9jy,members.csv,2026-12-24 23:10:00
+m00711,15/09/2021,12-17,junior,b02,zz8 4bn,members.csv,2026-12-24 23:10:00
+m00712,18/07/2015,under 12,junior,b03,zz2 4gu,members.csv,2026-12-24 23:10:00
+m00713,21/04/2016,60+,concession,b05,zz3 5un,members.csv,2026-12-24 23:10:00
+m00714,12/09/2018,18-34,standard,b03,zz37pt,members.csv,2026-12-24 23:10:00
+m00715,15/07/2020,60+,standard,b01,zz93xj,members.csv,2026-12-24 23:10:00
+m00716,05/02/2021,35-59,standard,b01,zz8 6by,members.csv,2026-12-24 23:10:00
+m00717,02/03/2025,18-34,standard,b01,zz2 8fy,members.csv,2026-12-24 23:10:00
+m00718,10/11/2018,35-59,standard,b05,zz1 5jl,members.csv,2026-12-24 23:10:00
+m00719,06/01/2016,under 12,junior,b01,zz2 9rj,members.csv,2026-12-24 23:10:00
+m00720,19/07/2019,18-34,standard,b08,zz7 3qy,members.csv,2026-12-24 23:10:00
+m00721,26/04/2024,35-59,standard,b01,zz1 3fx,members.csv,2026-12-24 23:10:00
+m00722,01/10/2023,18-34,standard,b03,zz5 2rz,members.csv,2026-12-24 23:10:00
+m00723,10/01/2017,18-34,standard,b03,zz85wf,members.csv,2026-12-24 23:10:00
+m00724,07/06/2021,under 12,junior,b02,zz6 9zq,members.csv,2026-12-24 23:10:00
+m00725,26/12/2016,35-59,standard,b07,zz9 6xx,members.csv,2026-12-24 23:10:00
+m00726,23/02/2019,under 12,junior,b05,zz5 9zn,members.csv,2026-12-24 23:10:00
+m00727,11/05/2023,60+,concession,b05,zz8 4jt,members.csv,2026-12-24 23:10:00
+m00728,22/02/2019,35-59,standard,b02,zz8 7fn,members.csv,2026-12-24 23:10:00
+m00729,13/10/2017,60+,concession,b02,zz3 1ty,members.csv,2026-12-24 23:10:00
+m00730,22/05/2021,18-34,standard,b03,zz1 8gj,members.csv,2026-12-24 23:10:00
+m00731,26/08/2024,60+,concession,b05,zz3 7wt,members.csv,2026-12-24 23:10:00
+m00732,15/10/2016,35-59,standard,b02,zz5 5te,members.csv,2026-12-24 23:10:00
+m00733,10/01/2023,35-59,standard,b05,,members.csv,2026-12-24 23:10:00
+m00734,27/04/2021,18-34,standard,b07,zz1 2se,members.csv,2026-12-24 23:10:00
+m00735,06/03/2016,18-34,standard,b01,zz11tt,members.csv,2026-12-24 23:10:00
+m00736,23/11/2017,35-59,standard,b03,zz8 9pw,members.csv,2026-12-24 23:10:00
+m00737,02/11/2024,18-34,standard,b02,zz6 2nd,members.csv,2026-12-24 23:10:00
+m00738,23/05/2016,60+,concession,b05,zz2 8nl,members.csv,2026-12-24 23:10:00
+m00739,17/02/2018,18-34,standard,b02,zz2 2lq,members.csv,2026-12-24 23:10:00
+m00740,07/05/2018,18-34,standard,b01,zz26wy,members.csv,2026-12-24 23:10:00
+m00741,10/08/2024,35-59,standard,b03,zz9 1dw,members.csv,2026-12-24 23:10:00
+m00742,07/06/2017,60+,standard,b01,zz8 4bq,members.csv,2026-12-24 23:10:00
+m00743,17/05/2022,35-59,standard,b06,zz65bz,members.csv,2026-12-24 23:10:00
+m00744,10/04/2019,60+,concession,b06,zz35ax,members.csv,2026-12-24 23:10:00
+m00745,07/12/2017,35-59,standard,b01,zz5 9fh,members.csv,2026-12-24 23:10:00
+m00746,06/04/2020,35-59,standard,b01,zz4 3fu,members.csv,2026-12-24 23:10:00
+m00747,21/10/2020,18-34,standard,b03,zz63yd,members.csv,2026-12-24 23:10:00
+m00748,31/05/2020,18-34,standard,b03,zz3 1jj,members.csv,2026-12-24 23:10:00
+m00749,01/10/2017,under 12,junior,b02,zz5 2hp,members.csv,2026-12-24 23:10:00
+m00750,13/09/2018,60+,standard,b03,zz3 6wa,members.csv,2026-12-24 23:10:00
+m00751,14/12/2019,18-34,standard,b03,zz14sa,members.csv,2026-12-24 23:10:00
+m00752,03/05/2022,under 12,junior,b01,zz2 4td,members.csv,2026-12-24 23:10:00
+m00753,18/09/2018,under 12,junior,b05,zz4 1td,members.csv,2026-12-24 23:10:00
+m00754,16/06/2017,under 12,junior,b04,zz4 4se,members.csv,2026-12-24 23:10:00
+m00755,16/03/2023,12-17,junior,b07,zz6 1px,members.csv,2026-12-24 23:10:00
+m00756,26/06/2016,60+,standard,b01,zz7 3db,members.csv,2026-12-24 23:10:00
+m00757,01/03/2019,60+,standard,b01,zz69qe,members.csv,2026-12-24 23:10:00
+m00758,23/04/2025,under 12,junior,b08,zz1 5jl,members.csv,2026-12-24 23:10:00
+m00759,19/09/2023,under 12,junior,b01,zz3 6fz,members.csv,2026-12-24 23:10:00
+m00760,02/11/2020,35-59,standard,b03,zz2 1hh,members.csv,2026-12-24 23:10:00
+m00761,27/06/2021,18-34,standard,b06,zz6 7xw,members.csv,2026-12-24 23:10:00
+m00762,09/11/2017,18-34,standard,b04,zz2 6ez,members.csv,2026-12-24 23:10:00
+m00763,16/02/2023,18-34,standard,b01,zz3 5gp,members.csv,2026-12-24 23:10:00
+m00764,11/10/2024,35-59,standard,b01,zz5 9pw,members.csv,2026-12-24 23:10:00
+m00765,25/01/2022,under 12,junior,b07,zz9 9ux,members.csv,2026-12-24 23:10:00
+m00766,22/02/2019,60+,standard,b01,zz5 2se,members.csv,2026-12-24 23:10:00
+m00767,08/04/2015,35-59,standard,b04,zz89yu,members.csv,2026-12-24 23:10:00
+m00768,12/09/2019,18-34,standard,b05,zz4 6fn,members.csv,2026-12-24 23:10:00
+m00769,28/04/2021,12-17,junior,b03,zz3 4ft,members.csv,2026-12-24 23:10:00
+m00770,26/07/2015,18-34,standard,b05,zz1 5ub,members.csv,2026-12-24 23:10:00
+m00771,06/05/2017,60+,concession,b01,zz61wn,members.csv,2026-12-24 23:10:00
+m00772,28/09/2023,60+,standard,b05,zz9 2py,members.csv,2026-12-24 23:10:00
+m00773,10/10/2025,under 12,junior,b03,zz5 7wz,members.csv,2026-12-24 23:10:00
+m00774,19/07/2019,35-59,standard,b01,zz8 7gl,members.csv,2026-12-24 23:10:00
+m00775,14/03/2019,35-59,standard,b05,zz1 2eg,members.csv,2026-12-24 23:10:00
+m00776,11/08/2021,35-59,standard,b03,zz8 8nt,members.csv,2026-12-24 23:10:00
+m00777,20/01/2023,60+,concession,b03,zz6 4xq,members.csv,2026-12-24 23:10:00
+m00778,16/11/2023,12-17,junior,b07,zz2 8hp,members.csv,2026-12-24 23:10:00
+m00779,04/05/2021,under 12,junior,b06,zz96tn,members.csv,2026-12-24 23:10:00
+m00780,19/05/2021,35-59,standard,b02,zz8 7wl,members.csv,2026-12-24 23:10:00
+m00781,16/01/2025,18-34,standard,b05,zz9 7jz,members.csv,2026-12-24 23:10:00
+m00782,13/10/2018,18-34,standard,b01,zz8 7ry,members.csv,2026-12-24 23:10:00
+m00783,03/02/2015,18-34,standard,b07,zz6 6dw,members.csv,2026-12-24 23:10:00
+m00784,06/01/2021,35-59,standard,b01,zz2 6hg,members.csv,2026-12-24 23:10:00
+m00785,03/02/2021,12-17,junior,b06,zz3 9gh,members.csv,2026-12-24 23:10:00
+m00786,18/01/2024,18-34,standard,b01,zz4 4da,members.csv,2026-12-24 23:10:00
+m00787,04/05/2021,60+,standard,b03,zz3 9gh,members.csv,2026-12-24 23:10:00
+m00788,14/12/2019,35-59,standard,b01,zz9 6pl,members.csv,2026-12-24 23:10:00
+m00789,16/08/2019,18-34,standard,b01,zz9 9rx,members.csv,2026-12-24 23:10:00
+m00790,18/01/2015,under 12,junior,b02,zz3 8bs,members.csv,2026-12-24 23:10:00
+m00791,07/05/2015,35-59,standard,b06,zz9 8zw,members.csv,2026-12-24 23:10:00
+m00792,18/02/2018,12-17,junior,b07,zz2 3fj,members.csv,2026-12-24 23:10:00
+m00793,13/05/2023,35-59,standard,b05,zz6 1tl,members.csv,2026-12-24 23:10:00
+m00794,10/03/2021,under 12,junior,b01,zz8 6lf,members.csv,2026-12-24 23:10:00
+m00795,19/06/2020,35-59,standard,b05,zz7 9ew,members.csv,2026-12-24 23:10:00
+m00796,30/03/2020,35-59,standard,b01,zz3 5uw,members.csv,2026-12-24 23:10:00
+m00797,20/09/2022,under 12,junior,b08,zz28wr,members.csv,2026-12-24 23:10:00
+m00798,20/05/2024,60+,concession,b08,zz4 5tx,members.csv,2026-12-24 23:10:00
+m00799,21/03/2025,60+,concession,b08,zz6 5zs,members.csv,2026-12-24 23:10:00
+m00800,10/04/2021,60+,concession,b03,zz7 4el,members.csv,2026-12-24 23:10:00
