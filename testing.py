@@ -316,3 +316,22 @@ def date_logic_check(silver_tables):
     display(date_rule_check)
     print(f"\nOVERALL: {'PASS' if (date_rule_check['result'] == 'PASS').all() else 'FAIL'}")
     return date_rule_check
+
+def gold_loans_check(silver_tables, gold_loans):
+    """
+    Check: gold_loans has the same number of records and unique loan IDs as the silver loans.
+    INPUT: silver_tables (dict of DataFrames; uses loans); gold_loans (DataFrame)
+    OUTPUT: DataFrame with one row per check and its PASS/FAIL
+    """
+    loans = silver_tables["loans"]
+    gold_check = pd.DataFrame({
+        "check": ["records", "unique loan IDs"],
+        "silver_loans": [len(loans), loans["loan_id"].nunique()],
+        "gold_loans": [len(gold_loans), gold_loans["loan_id"].nunique()],
+    })
+    gold_check["result"] = np.where(gold_check["silver_loans"] == gold_check["gold_loans"], "PASS", "FAIL")
+
+    print(f"{line}\n GOLD LOANS CHECK: SILVER vs GOLD\n{line}")
+    display(gold_check)
+    print(f"\nOVERALL: {'PASS' if (gold_check['result'] == 'PASS').all() else 'FAIL'}")
+    return gold_check
