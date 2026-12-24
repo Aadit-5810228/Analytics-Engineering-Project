@@ -368,3 +368,17 @@ def loan_month_check(gold_loans):
     print(f"{line}\n LOAN MONTH CHECK: NO MISSING VALUES\n{line}")
     missing = gold_loans["loan_month"].isna() | (gold_loans["loan_month"].astype(str).str.strip() == "")
     return show_result("gold_loans.loan_month has no missing values", gold_loans[missing])
+
+def days_check(gold_loans):
+    """
+    Check: days_late is above 0 for every late loan, and days_overdue is above 0 for every outstanding loan.
+    INPUT: gold_loans (DataFrame)
+    OUTPUT: True if both checks passed, False if not
+    """
+    late = gold_loans[gold_loans["return_status"] == "late"]
+    outstanding = gold_loans[gold_loans["return_status"] == "outstanding"]
+
+    print(f"{line}\n DAYS CHECK   |   {len(late):,} late loans, {len(outstanding):,} outstanding loans\n{line}")
+    late_ok = show_result("days_late is above 0 for late loans", late[~(late["days_late"] > 0)])
+    overdue_ok = show_result("days_overdue is above 0 for outstanding loans", outstanding[~(outstanding["days_overdue"] > 0)])
+    return late_ok and overdue_ok
