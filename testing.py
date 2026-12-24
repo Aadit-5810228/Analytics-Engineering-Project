@@ -358,3 +358,13 @@ def unknown_items_check(silver_tables, gold_loans):
 
     print(f"{line}\n UNKNOWN ITEMS CHECK   |   {not_found.sum():,} loans with an item not in the items table\n{line}")
     return show_result("item_type and category are 'unknown' only for items not found", bad_rows)
+
+def loan_month_check(gold_loans):
+    """
+    Check: every loan in gold_loans has a loan month.
+    INPUT: gold_loans (DataFrame)
+    OUTPUT: True if no loan month is missing, False if not
+    """
+    print(f"{line}\n LOAN MONTH CHECK: NO MISSING VALUES\n{line}")
+    missing = gold_loans["loan_month"].isna() | (gold_loans["loan_month"].astype(str).str.strip() == "")
+    return show_result("gold_loans.loan_month has no missing values", gold_loans[missing])
