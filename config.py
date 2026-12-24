@@ -60,3 +60,6 @@ EXPECTED_BLANK_RECORDS = {"items": 0, "loans": 258}
 LOAN_LINKS = [("item_id", "items", "item_id"),
               ("member_id", "members", "member_id"),
               ("branch", "branches", "branch_name")]
+
+# ---- Gold layer ----
+AS_OF_DATE = "01/02/2026"    # "today" for open loans = the latest date in the data (last return date)
