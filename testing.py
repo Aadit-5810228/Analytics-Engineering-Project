@@ -382,3 +382,22 @@ def days_check(gold_loans):
     late_ok = show_result("days_late is above 0 for late loans", late[~(late["days_late"] > 0)])
     overdue_ok = show_result("days_overdue is above 0 for outstanding loans", outstanding[~(outstanding["days_overdue"] > 0)])
     return late_ok and overdue_ok
+
+def branch_monthly_check(gold_loans, gold_branch_monthly):
+    """
+    Check: the loans and borrowing members in gold_branch_monthly add up to gold_loans.
+    INPUT: gold_loans (DataFrame); gold_branch_monthly (DataFrame)
+    OUTPUT: DataFrame with one row per check and its PASS/FAIL
+    """
+    members = gold_loans[["branch", "loan_month", "member_id"]].drop_duplicates()   # each member once per branch per month
+    monthly_check = pd.DataFrame({
+        "check": ["unique loans", "unique members per branch per month"],
+        "gold_loans": [gold_loans["loan_id"].nunique(), len(members)],
+        "gold_branch_monthly": [gold_branch_monthly["loans"].sum(), gold_branch_monthly["borrowing_members"].sum()],
+    })
+    monthly_check["result"] = np.where(monthly_check["gold_loans"] == monthly_check["gold_branch_monthly"], "PASS", "FAIL")
+
+    print(f"{line}\n BRANCH MONTHLY CHECK: GOLD_LOANS vs GOLD_BRANCH_MONTHLY\n{line}")
+    display(monthly_check)
+    print(f"\nOVERALL: {'PASS' if (monthly_check['result'] == 'PASS').all() else 'FAIL'}")
+    return monthly_check
