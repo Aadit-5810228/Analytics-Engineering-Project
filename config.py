@@ -9,7 +9,7 @@ LAKE_DIR = os.path.join(PROJECT_DIR, "datalake")            # datalake/bronze, d
 # ---- Git ----
 GIT_NAME = "Aadit-5810228"
 GIT_EMAIL = "Aadit-5810228@users.noreply.github.com"        # GitHub no-reply address, not a real email
-COMMIT_MESSAGE = "Update bronze and silver layers"
+COMMIT_MESSAGE = "Update bronze, silver and gold layers"
 
 # ---- Table structure ----
 ID_COLUMNS = {"branches": "branch_id", "members": "member_id", "items": "item_id", "loans": "loan_id"}
